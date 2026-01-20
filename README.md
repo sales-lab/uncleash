@@ -25,7 +25,3 @@ This pipeline leverages state-of-the-art Protein Language Models (ESM2 and ProtT
 
 ## Visualization
 - Bokeh_visualization_positives.py
-- visualization_by_positive_type_ESM2.html
-- visualization_by_positive_type_T5.html
-- cluster_visualization_esm2.html
-- cluster_visualization_t5.html
