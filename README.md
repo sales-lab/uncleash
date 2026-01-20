@@ -14,8 +14,12 @@ Step 3: XGBoost training:
                     -XGB_training.py
 Step 4: XGBoost cluster prediction:
                     -Cluster_prediction.py
-Step 4: Sequence extraction
+Step 4: Sequence extraction:
                     -Sequence_MEME_analysis.py
-                    -
-Step 5: Visualization
-
+                    -extract_all_candidates.py (candidates >= 0.5) --> optional
+Visualization:
+    -Bokeh_visualization_positives.py
+    -visualization_by_positive_type_ESM2.html
+    -visualization_by_positive_type_T5.html
+    -cluster_visualization_esm2.html
+    -cluster_visualization_t5.html
