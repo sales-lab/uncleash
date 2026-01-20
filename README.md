@@ -23,7 +23,7 @@ This pipeline leverages state-of-the-art Protein Language Models (ESM2 and ProtT
   - Sequence_MEME_analysis.py
   - extract_all_candidates.py (candidates ≥ 0.5) → optional
 
-### Visualization
+## Visualization
 - Bokeh_visualization_positives.py
 - visualization_by_positive_type_ESM2.html
 - visualization_by_positive_type_T5.html
