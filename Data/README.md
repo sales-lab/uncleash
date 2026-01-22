@@ -4,7 +4,7 @@ This directory contains positive sequences used in this study. Each file corresp
 
 | Filename | Contents / Species |
 |----------|-------------------|
-| **240730_Positive_Peptides_CLE.txt** | **Multi-species reference set**. Contains CLE peptides from species without dedicated files, mainly: *Arabidopsis thaliana*, *Solanum lycopersicum* (tomato), *Fragaria vesca* (strawberry), plus additional CLEs from literature. |
+| **240730_Positive_Peptides_CLE.txt** | **Multi-species reference set**. Contains CLE peptides from species without dedicated files: *Arabidopsis thaliana*, *Solanum lycopersicum* (tomato), *Fragaria vesca* (strawberry), plus additional CLEs from literature. |
 | **240725_GLV_test.txt** | GLV / RGF family peptides (Root Meristem Growth Factors). |
 | **VIT_CLE_Wang2019.txt** | *Vitis vinifera* (grapevine). |
 | **Prunus_persica_Francese2020.txt** | *Prunus persica* (peach). |
