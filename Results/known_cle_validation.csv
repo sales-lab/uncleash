@@ -1,0 +1,464 @@
+name,type,cle_probability
+tr|A0A6J0M0T8|A0A6J0M0T8_RAPSA CLAVATA3/ESR (CLE)-related protein 42 OS=Raphanus sativus OX=3726 GN=LOC108837535 PE=4 SV=1,fasta_file_Radish,0.9999304
+sp|Q3ECJ5|CLE14_ARATH CLAVATA3/ESR (CLE)-related protein 14 OS=Arabidopsis thaliana OX=3702 GN=CLE14 PE=1 SV=1,fasta_file_Arabidopsis,0.9999268
+tr|E9L576|E9L576_SOYBN CLE30 protein OS=Glycine max OX=3847 GN=GLYMA_10G274200 PE=4 SV=1,fasta_file_soybean,0.9999229
+tr|A0A6J0JR81|A0A6J0JR81_RAPSA CLAVATA3/ESR (CLE)-related protein 19 OS=Raphanus sativus OX=3726 GN=LOC108810449 PE=4 SV=1,fasta_file_Radish,0.99992204
+sp|Q6IWB1|CLE43_ARATH CLAVATA3/ESR (CLE)-related protein 43 OS=Arabidopsis thaliana OX=3702 GN=CLE43 PE=2 SV=1,fasta_file_Arabidopsis,0.99992
+tr|A0A6J0ND20|A0A6J0ND20_RAPSA CLAVATA3/ESR (CLE)-related protein 6-like OS=Raphanus sativus OX=3726 GN=LOC108853458 PE=3 SV=1,fasta_file_Radish,0.9999163
+tr|E9L552|E9L552_SOYBN CLE06 protein OS=Glycine max OX=3847 GN=GLYMA_19G128400 PE=4 SV=1,fasta_file_soybean,0.99991584
+sp|Q6IWB2|CLE42_ARATH CLAVATA3/ESR (CLE)-related protein 42 OS=Arabidopsis thaliana OX=3702 GN=CLE42 PE=2 SV=1,fasta_file_Arabidopsis,0.9999136
+tr|I1JWU9|I1JWU9_SOYBN CLE25 protein OS=Glycine max OX=3847 GN=GLYMA_04G169400 PE=4 SV=1,fasta_file_soybean,0.9999068
+tr|A0A6J0M1V9|A0A6J0M1V9_RAPSA CLAVATA3/ESR (CLE)-related protein 27-like OS=Raphanus sativus OX=3726 GN=LOC108837461 PE=4 SV=1,fasta_file_Radish,0.99990404
+tr|A0A6J0JS18|A0A6J0JS18_RAPSA CLAVATA3/ESR (CLE)-related protein 27 OS=Raphanus sativus OX=3726 GN=LOC108810763 PE=4 SV=1,fasta_file_Radish,0.99990165
+tr|A0A6J0P1W1|A0A6J0P1W1_RAPSA CLAVATA3/ESR (CLE)-related protein 20 OS=Raphanus sativus OX=3726 GN=LOC108860579 PE=4 SV=1,fasta_file_Radish,0.99989676
+tr|E9L568|E9L568_SOYBN CLE22 protein OS=Glycine max OX=3847 GN=WBb98N11.14 PE=4 SV=1,fasta_file_soybean,0.9998952
+tr|A0A6J0NJ94|A0A6J0NJ94_RAPSA CLAVATA3/ESR (CLE)-related protein 42 OS=Raphanus sativus OX=3726 GN=LOC108855008 PE=4 SV=1,fasta_file_Radish,0.9998907
+sp|Q3ECU1|CLE11_ARATH CLAVATA3/ESR (CLE)-related protein 11 OS=Arabidopsis thaliana OX=3702 GN=CLE11 PE=2 SV=1,fasta_file_Arabidopsis,0.99988866
+tr|E9L557|E9L557_SOYBN CLE11 protein OS=Glycine max OX=3847 GN=GLYMA_14G087000 PE=4 SV=1,fasta_file_soybean,0.9998803
+tr|E9L556|E9L556_SOYBN CLE10 protein OS=Glycine max OX=3847 GN=GLYMA_10G237100 PE=4 SV=1,fasta_file_soybean,0.9998802
+tr|E9L553|E9L553_SOYBN CLE07 protein OS=Glycine max OX=3847 GN=GLYMA_20G115800 PE=4 SV=1,fasta_file_soybean,0.9998772
+sp|Q4PSX1|CLE10_ARATH CLAVATA3/ESR (CLE)-related protein 10 OS=Arabidopsis thaliana OX=3702 GN=CLE10 PE=1 SV=1,fasta_file_Arabidopsis,0.99987066
+tr|A0A9W3D2D2|A0A9W3D2D2_RAPSA CLAVATA3/ESR (CLE)-related protein 11-like OS=Raphanus sativus OX=3726 GN=LOC130494788 PE=3 SV=1,fasta_file_Radish,0.9998697
+tr|E9L577|E9L577_SOYBN CLE31 protein OS=Glycine max OX=3847 GN=GLYMA_05G134700 PE=4 SV=1,fasta_file_soybean,0.9998652
+tr|E9L547|E9L547_SOYBN CLE01 protein OS=Glycine max OX=3847 GN=WBb76L15.13 PE=4 SV=1,fasta_file_soybean,0.9998648
+tr|I1KCT4|I1KCT4_SOYBN CLE25 protein OS=Glycine max OX=3847 GN=GLYMA_06G194000 PE=4 SV=1,fasta_file_soybean,0.99986446
+sp|O04547|CLE26_ARATH CLAVATA3/ESR (CLE)-related protein 26 OS=Arabidopsis thaliana OX=3702 GN=CLE26 PE=3 SV=1,fasta_file_Arabidopsis,0.9998641
+sp|Q8S8M2|CLE16_ARATH CLAVATA3/ESR (CLE)-related protein 16 OS=Arabidopsis thaliana OX=3702 GN=CLE16 PE=2 SV=1,fasta_file_Arabidopsis,0.9998596
+tr|A0A9W3CDF3|A0A9W3CDF3_RAPSA CLAVATA3/ESR (CLE)-related protein 16 OS=Raphanus sativus OX=3726 GN=LOC108825322 PE=4 SV=1,fasta_file_Radish,0.9998596
+tr|E9L579|E9L579_SOYBN CLE33 protein OS=Glycine max OX=3847 GN=GLYMA_01G196700 PE=4 SV=1,fasta_file_soybean,0.99985695
+tr|I1J653|I1J653_SOYBN Root meristem growth factor 8 OS=Glycine max OX=3847 GN=GLYMA_01G065000 PE=4 SV=1,fasta_file_soybean,0.99985576
+sp|Q9LUA1|CLE27_ARATH CLAVATA3/ESR (CLE)-related protein 27 OS=Arabidopsis thaliana OX=3702 GN=CLE27 PE=2 SV=1,fasta_file_Arabidopsis,0.999853
+tr|I1JEK0|I1JEK0_SOYBN Root meristem growth factor 8 OS=Glycine max OX=3847 GN=LOC100500368 PE=4 SV=2,fasta_file_soybean,0.99985266
+tr|E9L550|E9L550_SOYBN CLE04 protein OS=Glycine max OX=3847 GN=GLYMA_20G185400 PE=3 SV=1,fasta_file_soybean,0.9998517
+tr|E9L563|E9L563_SOYBN CLE17 protein OS=Glycine max OX=3847 GN=GLYMA_20G233400 PE=4 SV=1,fasta_file_soybean,0.99984837
+sp|Q8S8N3|CLE6_ARATH CLAVATA3/ESR (CLE)-related protein 6 OS=Arabidopsis thaliana OX=3702 GN=CLE6 PE=2 SV=1,fasta_file_Arabidopsis,0.999848
+tr|A0A9W3D051|A0A9W3D051_RAPSA Protein GOLVEN 5 OS=Raphanus sativus OX=3726 GN=LOC130506462 PE=4 SV=1,fasta_file_Radish,0.9998442
+sp|O24618|ESR2B_MAIZE CLAVATA3/ESR (CLE)-related protein 2-B OS=Zea mays OX=4577 GN=ESR2B PE=2 SV=1,fasta_file_mays,0.9998393
+sp|O04547-2|CLE26_ARATH Isoform 2 of CLAVATA3/ESR (CLE)-related protein 26 OS=Arabidopsis thaliana OX=3702 GN=CLE26,fasta_file_Arabidopsis,0.9998387
+tr|E9L575|E9L575_SOYBN CLE29 protein OS=Glycine max OX=3847 GN=GLYMA_09G048500 PE=4 SV=1,fasta_file_soybean,0.9998386
+tr|A0A1D6HBC4|A0A1D6HBC4_MAIZE CLE family OsCLE401 protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d016940 PE=4 SV=1,fasta_file_mays,0.9998332
+tr|A0A1D6M9Q8|A0A1D6M9Q8_MAIZE CLE family OsCLE508 protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d038680 PE=1 SV=1,fasta_file_mays,0.99983215
+tr|A0A6J0KHW0|A0A6J0KHW0_RAPSA CLAVATA3/ESR (CLE)-related protein 22-like OS=Raphanus sativus OX=3726 GN=LOC108818245 PE=4 SV=1,fasta_file_Radish,0.9998318
+tr|A0A6J0M9A2|A0A6J0M9A2_RAPSA CLAVATA3/ESR (CLE)-related protein 12-like OS=Raphanus sativus OX=3726 GN=LOC108840313 PE=3 SV=1,fasta_file_Radish,0.99983156
+tr|A0A6J0MSL6|A0A6J0MSL6_RAPSA CLAVATA3/ESR (CLE)-related protein 22-like OS=Raphanus sativus OX=3726 GN=LOC108846157 PE=4 SV=2,fasta_file_Radish,0.9998282
+tr|D7TLV5|D7TLV5_VITVI CLAVATA3/ESR (CLE)-related protein 46 OS=Vitis vinifera OX=29760 GN=VIT_13s0019g00920 PE=4 SV=1,fasta_file_vitis,0.9998241
+tr|A0A6J0L6Z7|A0A6J0L6Z7_RAPSA CLAVATA3/ESR (CLE)-related protein 45-like OS=Raphanus sativus OX=3726 GN=LOC108826373 PE=4 SV=1,fasta_file_Radish,0.999821
+tr|A0A6J0MC54|A0A6J0MC54_RAPSA CLAVATA3/ESR (CLE)-related protein 1 OS=Raphanus sativus OX=3726 GN=LOC108841390 PE=3 SV=1,fasta_file_Radish,0.9998142
+tr|E9L578|E9L578_SOYBN CLE32 protein OS=Glycine max OX=3847 GN=GLYMA_10G154900 PE=4 SV=1,fasta_file_soybean,0.9998111
+tr|A0A6J0L5G9|A0A6J0L5G9_RAPSA CLAVATA3/ESR (CLE)-related protein 10 OS=Raphanus sativus OX=3726 GN=LOC108826236 PE=3 SV=1,fasta_file_Radish,0.99981064
+tr|E9L569|E9L569_SOYBN CLE23 protein OS=Glycine max OX=3847 GN=GLYMA_14G036500 PE=4 SV=1,fasta_file_soybean,0.9998098
+tr|A0A9W3CCE9|A0A9W3CCE9_RAPSA Protein GOLVEN 1-like OS=Raphanus sativus OX=3726 GN=LOC130499211 PE=4 SV=1,fasta_file_Radish,0.99980885
+tr|W6E8S1|W6E8S1_RAPSA CLAVATA3/ESR (CLE)-related protein 17 OS=Raphanus sativus OX=3726 GN=CLE17 PE=2 SV=1,fasta_file_Radish,0.9998049
+tr|A0A6J0NT59|A0A6J0NT59_RAPSA CLAVATA3/ESR (CLE)-related protein 20 OS=Raphanus sativus OX=3726 GN=LOC108858161 PE=4 SV=2,fasta_file_Radish,0.9998035
+tr|A0A6J0KPM3|A0A6J0KPM3_RAPSA CLAVATA3/ESR (CLE)-related protein 11 OS=Raphanus sativus OX=3726 GN=LOC108821365 PE=3 SV=2,fasta_file_Radish,0.9998031
+tr|V7C5P7|V7C5P7_PHAVU Root meristem growth factor 8 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_003G038200g PE=4 SV=1,fasta_file_bean,0.99979347
+sp|Q6DSU1|GLV5_ARATH Protein GOLVEN 5 OS=Arabidopsis thaliana OX=3702 GN=GLV5 PE=1 SV=1,fasta_file_Arabidopsis,0.9997873
+tr|A0A6J0MSE2|A0A6J0MSE2_RAPSA CLAVATA3/ESR (CLE)-related protein 17-like OS=Raphanus sativus OX=3726 GN=LOC108846339 PE=4 SV=1,fasta_file_Radish,0.9997857
+sp|O24565|ESR2A_MAIZE CLAVATA3/ESR (CLE)-related protein ESR2 OS=Zea mays OX=4577 GN=ESR2 PE=1 SV=1,fasta_file_mays,0.9997843
+tr|W6EB21|W6EB21_RAPSA CLAVATA3/ESR (CLE)-related protein 13 OS=Raphanus sativus OX=3726 GN=CLE13 PE=2 SV=1,fasta_file_Radish,0.99978405
+tr|A0A6J0MSM7|A0A6J0MSM7_RAPSA CLAVATA3/ESR (CLE)-related protein 6 OS=Raphanus sativus OX=3726 GN=LOC108846750 PE=3 SV=1,fasta_file_Radish,0.99978346
+tr|M5XZR3|M5XZR3_PRUPE CLAVATA3/ESR (CLE)-related protein 25-like OS=Prunus persica OX=3760 GN=PRUPE_1G263100 PE=4 SV=1,fasta_file_prunus,0.99978226
+tr|M5WZX3|M5WZX3_PRUPE CLAVATA3/ESR (CLE)-related protein 25 OS=Prunus persica OX=3760 GN=PRUPE_3G275200 PE=4 SV=1,fasta_file_prunus,0.9997807
+sp|Q8W261|CLE19_ARATH CLAVATA3/ESR (CLE)-related protein 19 OS=Arabidopsis thaliana OX=3702 GN=CLE19 PE=2 SV=1,fasta_file_Arabidopsis,0.99977916
+tr|A0A6J0NST6|A0A6J0NST6_RAPSA CLAVATA3/ESR (CLE)-related protein 11-like OS=Raphanus sativus OX=3726 GN=LOC108857705 PE=3 SV=1,fasta_file_Radish,0.9997787
+tr|A0A9W3D3A2|A0A9W3D3A2_RAPSA Protein CLAVATA 3-like isoform X2 OS=Raphanus sativus OX=3726 GN=LOC130507565 PE=3 SV=1,fasta_file_Radish,0.9997619
+tr|F6HEW7|F6HEW7_VITVI CLAVATA3/ESR (CLE)-related protein 27 OS=Vitis vinifera OX=29760 GN=VIT_01s0011g03550 PE=4 SV=1,fasta_file_vitis,0.99975854
+sp|Q3ECD6|CLE1_ARATH CLAVATA3/ESR (CLE)-related protein 1 OS=Arabidopsis thaliana OX=3702 GN=CLE1 PE=1 SV=1,fasta_file_Arabidopsis,0.9997569
+tr|A0A6J0NZ93|A0A6J0NZ93_RAPSA CLAVATA3/ESR (CLE)-related protein 21 OS=Raphanus sativus OX=3726 GN=LOC108860201 PE=4 SV=1,fasta_file_Radish,0.99975497
+tr|E9L565|E9L565_SOYBN CLE19 protein OS=Glycine max OX=3847 GN=GLYMA_01G056400 PE=3 SV=1,fasta_file_soybean,0.9997545
+tr|E9L558|E9L558_SOYBN CLE12 protein OS=Glycine max OX=3847 GN=GLYMA_15G155800 PE=4 SV=1,fasta_file_soybean,0.99974686
+sp|Q6NMF0|CLE13_ARATH CLAVATA3/ESR (CLE)-related protein 13 OS=Arabidopsis thaliana OX=3702 GN=CLE13 PE=2 SV=1,fasta_file_Arabidopsis,0.9997446
+tr|D7U3I3|D7U3I3_VITVI CLAVATA3/ESR (CLE)-related protein 44 OS=Vitis vinifera OX=29760 GN=VIT_07s0005g06160 PE=4 SV=1,fasta_file_vitis,0.999742
+tr|A0A6J0MU46|A0A6J0MU46_RAPSA Protein GOLVEN 10 OS=Raphanus sativus OX=3726 GN=LOC108846968 PE=4 SV=1,fasta_file_Radish,0.9997397
+sp|Q9FZE4|CLE9_ARATH CLAVATA3/ESR (CLE)-related protein 9 OS=Arabidopsis thaliana OX=3702 GN=CLE9 PE=1 SV=2,fasta_file_Arabidopsis,0.99973756
+sp|Q9LV97|CLE21_ARATH CLAVATA3/ESR (CLE)-related protein 21 OS=Arabidopsis thaliana OX=3702 GN=CLE21 PE=2 SV=1,fasta_file_Arabidopsis,0.99973446
+tr|A0A6J0ND66|A0A6J0ND66_RAPSA CLAVATA3/ESR (CLE)-related protein 2-like OS=Raphanus sativus OX=3726 GN=LOC108853568 PE=3 SV=1,fasta_file_Radish,0.99973375
+tr|A0A6J0LKM1|A0A6J0LKM1_RAPSA Protein GOLVEN 1-like OS=Raphanus sativus OX=3726 GN=LOC108831182 PE=4 SV=1,fasta_file_Radish,0.9997255
+sp|Q941C5|CLE44_ARATH CLAVATA3/ESR (CLE)-related protein 44 OS=Arabidopsis thaliana OX=3702 GN=CLE44 PE=1 SV=1,fasta_file_Arabidopsis,0.9997253
+tr|A0A6J0NRE7|A0A6J0NRE7_RAPSA CLAVATA3/ESR (CLE)-related protein 41 OS=Raphanus sativus OX=3726 GN=LOC108857555 PE=4 SV=1,fasta_file_Radish,0.99972516
+sp|Q29PU4|CLE12_ARATH CLAVATA3/ESR (CLE)-related protein 12 OS=Arabidopsis thaliana OX=3702 GN=CLE12 PE=2 SV=1,fasta_file_Arabidopsis,0.9997243
+sp|Q6ID76|GLV7_ARATH Protein GOLVEN 7 OS=Arabidopsis thaliana OX=3702 GN=GLV7 PE=1 SV=1,fasta_file_Arabidopsis,0.9997224
+tr|E9L561|E9L561_SOYBN CLE15 protein OS=Glycine max OX=3847 GN=GLYMA_05G205400 PE=4 SV=1,fasta_file_soybean,0.9997217
+tr|A0A6J0JLJ4|A0A6J0JLJ4_RAPSA CLAVATA3/ESR (CLE)-related protein 16 OS=Raphanus sativus OX=3726 GN=LOC108808008 PE=4 SV=1,fasta_file_Radish,0.9997216
+tr|A0A251NLT8|A0A251NLT8_PRUPE CLAVATA3/ESR (CLE)-related protein 46 OS=Prunus persica OX=3760 GN=PRUPE_6G080300 PE=4 SV=1,fasta_file_prunus,0.9997199
+tr|E9L570|E9L570_SOYBN CLE24 protein OS=Glycine max OX=3847 GN=GLYMA_10G205100 PE=3 SV=1,fasta_file_soybean,0.99971586
+tr|A0A6J0JVA1|A0A6J0JVA1_RAPSA CLAVATA3/ESR (CLE)-related protein 5-like OS=Raphanus sativus OX=3726 GN=LOC108811152 PE=3 SV=1,fasta_file_Radish,0.9997129
+sp|Q8L9H6|CLE17_ARATH CLAVATA3/ESR (CLE)-related protein 17 OS=Arabidopsis thaliana OX=3702 GN=CLE17 PE=2 SV=1,fasta_file_Arabidopsis,0.9997037
+tr|A0A6J0LXK4|A0A6J0LXK4_RAPSA CLAVATA3/ESR (CLE)-related protein 2-like OS=Raphanus sativus OX=3726 GN=LOC108835796 PE=4 SV=1,fasta_file_Radish,0.9997031
+tr|A0A9W3DDD0|A0A9W3DDD0_RAPSA CLAVATA3/ESR (CLE)-related protein 5-like OS=Raphanus sativus OX=3726 GN=LOC130509713 PE=3 SV=1,fasta_file_Radish,0.9997011
+tr|A0A6J0NPU7|A0A6J0NPU7_RAPSA CLAVATA3/ESR (CLE)-related protein 41 OS=Raphanus sativus OX=3726 GN=LOC108857305 PE=4 SV=1,fasta_file_Radish,0.9996965
+tr|E9L582|E9L582_SOYBN CLE36 protein OS=Glycine max OX=3847 GN=GLYMA_08G012300 PE=4 SV=1,fasta_file_soybean,0.99969304
+tr|A0A6J0LKA7|A0A6J0LKA7_RAPSA CLAVATA3/ESR (CLE)-related protein 9-like OS=Raphanus sativus OX=3726 GN=LOC108831381 PE=3 SV=1,fasta_file_Radish,0.9996872
+sp|Q2V4E2|CLE8_ARATH CLAVATA3/ESR (CLE)-related protein 8 OS=Arabidopsis thaliana OX=3702 GN=CLE8 PE=1 SV=1,fasta_file_Arabidopsis,0.9996853
+tr|A0A1S3AUM2|A0A1S3AUM2_CUCME CLAVATA3/ESR (CLE)-related protein 17-like OS=Cucumis melo OX=3656 GN=LOC103483038 PE=4 SV=1,fasta_file_melon,0.99968445
+tr|A0A6J0KAN8|A0A6J0KAN8_RAPSA CLAVATA3/ESR (CLE)-related protein 45-like OS=Raphanus sativus OX=3726 GN=LOC108816576 PE=4 SV=1,fasta_file_Radish,0.9996823
+sp|Q84W98|CLE41_ARATH CLAVATA3/ESR (CLE)-related protein 41 OS=Arabidopsis thaliana OX=3702 GN=CLE41 PE=1 SV=1,fasta_file_Arabidopsis,0.9996817
+sp|Q8S8N2|CLE5_ARATH CLAVATA3/ESR (CLE)-related protein 5 OS=Arabidopsis thaliana OX=3702 GN=CLE5 PE=2 SV=2,fasta_file_Arabidopsis,0.99968123
+tr|E9L562|E9L562_SOYBN CLE16 protein OS=Glycine max OX=3847 GN=GLYMA_11G045000 PE=4 SV=1,fasta_file_soybean,0.99967
+tr|A0A0R0GVW8|A0A0R0GVW8_SOYBN CLAVATA3/ESR (CLE)-related protein 25 OS=Glycine max OX=3847 GN=GLYMA_13G067000 PE=4 SV=1,fasta_file_soybean,0.9996525
+tr|A0A9W3DLI4|A0A9W3DLI4_RAPSA Root meristem growth factor 10-like OS=Raphanus sativus OX=3726 GN=LOC108853690 PE=4 SV=1,fasta_file_Radish,0.9996506
+tr|A0A6J0L586|A0A6J0L586_RAPSA CLAVATA3/ESR (CLE)-related protein 26 OS=Raphanus sativus OX=3726 GN=LOC108825869 PE=4 SV=1,fasta_file_Radish,0.9996494
+tr|A0A6J0NXB1|A0A6J0NXB1_RAPSA CLAVATA3/ESR (CLE)-related protein 43-like OS=Raphanus sativus OX=3726 GN=LOC108859487 PE=4 SV=1,fasta_file_Radish,0.9996481
+tr|A0A6J0LMM0|A0A6J0LMM0_RAPSA CLAVATA3/ESR (CLE)-related protein 2-like OS=Raphanus sativus OX=3726 GN=LOC108831579 PE=4 SV=1,fasta_file_Radish,0.99964356
+tr|A0A1P8AX22|A0A1P8AX22_ARATH CLAVATA3/ESR-RELATED 9 OS=Arabidopsis thaliana OX=3702 GN=CLE9 PE=3 SV=1,fasta_file_Arabidopsis,0.9996432
+tr|A0A1D6E8J2|A0A1D6E8J2_MAIZE Fon2-like cle protein1 OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d003320 PE=4 SV=1,fasta_file_mays,0.99964297
+sp|Q3EDI6|CLE20_ARATH CLAVATA3/ESR (CLE)-related protein 20 OS=Arabidopsis thaliana OX=3702 GN=CLE20 PE=2 SV=1,fasta_file_Arabidopsis,0.9996424
+tr|E9L560|E9L560_SOYBN CLE14 protein OS=Glycine max OX=3847 GN=GLYMA_13G292300 PE=3 SV=1,fasta_file_soybean,0.9996345
+tr|A0A1D6E956|A0A1D6E956_MAIZE CLE family OsCLE401 protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d003425 PE=4 SV=1,fasta_file_mays,0.9996325
+tr|V7BXG9|V7BXG9_PHAVU Nitrogen-induced CLE 1 OS=Phaseolus vulgaris OX=3885 GN=NIC1 PE=4 SV=1,fasta_file_bean,0.9996282
+sp|Q6IWA9|CLE45_ARATH CLAVATA3/ESR (CLE)-related protein 45 OS=Arabidopsis thaliana OX=3702 GN=CLE45 PE=1 SV=1,fasta_file_Arabidopsis,0.99962187
+tr|A0A9W3C8S4|A0A9W3C8S4_RAPSA CLAVATA3/ESR (CLE)-related protein 26 OS=Raphanus sativus OX=3726 GN=LOC108840632 PE=4 SV=1,fasta_file_Radish,0.99961925
+tr|A0A6J0ND70|A0A6J0ND70_RAPSA CLAVATA3/ESR (CLE)-related protein 4 OS=Raphanus sativus OX=3726 GN=LOC108853505 PE=3 SV=2,fasta_file_Radish,0.9996159
+sp|Q9XF04-2|CLV3_ARATH Isoform 2 of Protein CLAVATA 3 OS=Arabidopsis thaliana OX=3702 GN=CLV3,fasta_file_Arabidopsis,0.9996147
+tr|E9L567|E9L567_SOYBN CLE21 protein OS=Glycine max OX=3847 GN=GLYMA_05G013600 PE=3 SV=1,fasta_file_soybean,0.9996138
+tr|A0A9W3D3T7|A0A9W3D3T7_RAPSA Root meristem growth factor 10-like OS=Raphanus sativus OX=3726 GN=LOC108836737 PE=4 SV=1,fasta_file_Radish,0.99960583
+tr|A0A6J0KRP9|A0A6J0KRP9_RAPSA CLAVATA3/ESR (CLE)-related protein 2 OS=Raphanus sativus OX=3726 GN=LOC108821700 PE=3 SV=1,fasta_file_Radish,0.9996055
+tr|E9L566|E9L566_SOYBN CLE20 protein OS=Glycine max OX=3847 GN=GLYMA_17G121800 PE=3 SV=1,fasta_file_soybean,0.99960035
+tr|A0A6J0KQ48|A0A6J0KQ48_RAPSA CLAVATA3/ESR (CLE)-related protein 9-like OS=Raphanus sativus OX=3726 GN=LOC108821573 PE=3 SV=1,fasta_file_Radish,0.999595
+sp|B3H5J1|GLV10_ARATH Protein GOLVEN 10 OS=Arabidopsis thaliana OX=3702 GN=GLV10 PE=1 SV=1,fasta_file_Arabidopsis,0.9995858
+tr|A0A6J0N4Q5|A0A6J0N4Q5_RAPSA CLAVATA3/ESR (CLE)-related protein 16-like OS=Raphanus sativus OX=3726 GN=LOC108850391 PE=4 SV=2,fasta_file_Radish,0.99957424
+tr|A0A9W3CJ89|A0A9W3CJ89_RAPSA Protein GOLVEN 11-like OS=Raphanus sativus OX=3726 GN=LOC130500629 PE=4 SV=1,fasta_file_Radish,0.9995597
+tr|A0A6J0KAJ8|A0A6J0KAJ8_RAPSA CLAVATA3/ESR (CLE)-related protein 1-like OS=Raphanus sativus OX=3726 GN=LOC108816923 PE=3 SV=1,fasta_file_Radish,0.99955505
+tr|A0A6J0NEC0|A0A6J0NEC0_RAPSA CLAVATA3/ESR (CLE)-related protein 2-like OS=Raphanus sativus OX=3726 GN=LOC108853569 PE=4 SV=1,fasta_file_Radish,0.9995407
+tr|A0A6J0NRN3|A0A6J0NRN3_RAPSA CLAVATA3/ESR (CLE)-related protein 9 OS=Raphanus sativus OX=3726 GN=LOC108857913 PE=3 SV=2,fasta_file_Radish,0.9995307
+tr|V7BER0|V7BER0_PHAVU Clavata3/ESR (CLE) gene family member OS=Phaseolus vulgaris OX=3885 GN=PHAVU_007G068500g PE=4 SV=1,fasta_file_bean,0.99952745
+tr|A0A6J0LFZ6|A0A6J0LFZ6_RAPSA CLAVATA3/ESR (CLE)-related protein 1 OS=Raphanus sativus OX=3726 GN=LOC108829401 PE=3 SV=1,fasta_file_Radish,0.9995189
+tr|V7BVP2|V7BVP2_PHAVU CLAVATA3/ESR-related protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_005G120600g PE=3 SV=1,fasta_file_bean,0.99951434
+sp|Q9FGF6|GLV2_ARATH Protein GOLVEN 2 OS=Arabidopsis thaliana OX=3702 GN=GLV2 PE=1 SV=1,fasta_file_Arabidopsis,0.999514
+tr|A5B228|A5B228_VITVI Root meristem growth factor 9 OS=Vitis vinifera OX=29760 GN=VIT_07s0031g01890 PE=4 SV=1,fasta_file_vitis,0.99951124
+tr|A0A6J0M9Z4|A0A6J0M9Z4_RAPSA CLAVATA3/ESR (CLE)-related protein 45 OS=Raphanus sativus OX=3726 GN=LOC108841040 PE=4 SV=1,fasta_file_Radish,0.9995103
+tr|K7L6Q6|K7L6Q6_SOYBN Root meristem growth factor 9 OS=Glycine max OX=3847 GN=GLYMA_08G144800 PE=4 SV=1,fasta_file_soybean,0.9995048
+tr|A0A0R0EGY5|A0A0R0EGY5_SOYBN CLAVATA3/ESR (CLE)-related protein 25 OS=Glycine max OX=3847 GN=GLYMA_19G017400 PE=4 SV=1,fasta_file_soybean,0.99950063
+tr|A0A6J0MUN4|A0A6J0MUN4_RAPSA CLAVATA3/ESR (CLE)-related protein 40-like OS=Raphanus sativus OX=3726 GN=LOC108846890 PE=4 SV=2,fasta_file_Radish,0.9994997
+sp|Q9XF04|CLV3_ARATH Protein CLAVATA 3 OS=Arabidopsis thaliana OX=3702 GN=CLV3 PE=1 SV=2,fasta_file_Arabidopsis,0.99949527
+tr|E9L580|E9L580_SOYBN CLE34 protein OS=Glycine max OX=3847 GN=GLYMA_17G237400 PE=4 SV=1,fasta_file_soybean,0.9994764
+tr|A0A1P8B009|A0A1P8B009_ARATH Root meristem growth factor OS=Arabidopsis thaliana OX=3702 GN=RGF3 PE=4 SV=1,fasta_file_Arabidopsis,0.99947506
+tr|V7AH69|V7AH69_PHAVU Rhizobia-induced CLE 2 OS=Phaseolus vulgaris OX=3885 GN=RIC2 PE=3 SV=1,fasta_file_bean,0.9994711
+tr|V7CJM1|V7CJM1_PHAVU CLAVATA3/ESR (CLE)-related protein 25 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_002G079000g PE=4 SV=1,fasta_file_bean,0.9994579
+sp|Q8S8N0|CLE4_ARATH CLAVATA3/ESR (CLE)-related protein 4 OS=Arabidopsis thaliana OX=3702 GN=CLE4 PE=2 SV=1,fasta_file_Arabidopsis,0.9994573
+sp|Q3E9I4|CLE22_ARATH CLAVATA3/ESR (CLE)-related protein 22 OS=Arabidopsis thaliana OX=3702 GN=CLE22 PE=2 SV=1,fasta_file_Arabidopsis,0.99945587
+sp|Q93VK8|GLV1_ARATH Protein GOLVEN 1 OS=Arabidopsis thaliana OX=3702 GN=GLV1 PE=1 SV=1,fasta_file_Arabidopsis,0.99945396
+tr|A0A6J0JSL5|A0A6J0JSL5_RAPSA Protein GOLVEN 11 OS=Raphanus sativus OX=3726 GN=LOC108811133 PE=4 SV=1,fasta_file_Radish,0.99944276
+tr|K7KLK3|K7KLK3_SOYBN Root meristem growth factor 9 OS=Glycine max OX=3847 GN=GLYMA_04G217800 PE=4 SV=1,fasta_file_soybean,0.9994412
+sp|O24602|ESR1_MAIZE CLAVATA3/ESR (CLE)-related protein ESR1 OS=Zea mays OX=4577 GN=ESR1 PE=1 SV=1,fasta_file_mays,0.99942255
+tr|E9L574|E9L574_SOYBN CLE28 protein OS=Glycine max OX=3847 GN=GLYMA_07G219600 PE=4 SV=1,fasta_file_soybean,0.9994216
+tr|A0A6J0JQ31|A0A6J0JQ31_RAPSA Protein GOLVEN 2-like OS=Raphanus sativus OX=3726 GN=LOC108810036 PE=4 SV=1,fasta_file_Radish,0.9994098
+tr|A0A9W3D3B7|A0A9W3D3B7_RAPSA Protein CLAVATA 3-like isoform X1 OS=Raphanus sativus OX=3726 GN=LOC130507565 PE=3 SV=1,fasta_file_Radish,0.9994085
+tr|E9L572|E9L572_SOYBN CLE26 protein OS=Glycine max OX=3847 GN=GLYMA_08G355400 PE=4 SV=1,fasta_file_soybean,0.9994079
+tr|A0A6J0KB48|A0A6J0KB48_RAPSA CLAVATA3/ESR (CLE)-related protein 40-like OS=Raphanus sativus OX=3726 GN=LOC108816739 PE=4 SV=1,fasta_file_Radish,0.9993986
+tr|E9L554|E9L554_SOYBN CLE08 protein OS=Glycine max OX=3847 GN=GLYMA_20G017800 PE=4 SV=1,fasta_file_soybean,0.9993938
+tr|E9L571|E9L571_SOYBN CLE25 protein OS=Glycine max OX=3847 GN=GLYMA_20G027000 PE=3 SV=1,fasta_file_soybean,0.9993923
+tr|A0A6J0JQ38|A0A6J0JQ38_RAPSA CLAVATA3/ESR (CLE)-related protein 9 OS=Raphanus sativus OX=3726 GN=LOC108810044 PE=3 SV=1,fasta_file_Radish,0.9993907
+sp|F4JBX1|RGF10_ARATH Root meristem growth factor 10 OS=Arabidopsis thaliana OX=3702 GN=RGF10 PE=1 SV=1,fasta_file_Arabidopsis,0.9993518
+sp|Q3E880|GLV11_ARATH Protein GOLVEN 11 OS=Arabidopsis thaliana OX=3702 GN=GLV11 PE=1 SV=2,fasta_file_Arabidopsis,0.9993026
+tr|C6TJW1|C6TJW1_SOYBN CLE05 protein OS=Glycine max OX=3847 GN=LOC100802727 PE=2 SV=1,fasta_file_soybean,0.99929154
+tr|I1KBD6|I1KBD6_SOYBN Root meristem growth factor 9 OS=Glycine max OX=3847 GN=GLYMA_06G148100 PE=4 SV=1,fasta_file_soybean,0.9992767
+tr|A0A6J0LZ45|A0A6J0LZ45_RAPSA CLAVATA3/ESR (CLE)-related protein 26 OS=Raphanus sativus OX=3726 GN=LOC108836893 PE=4 SV=1,fasta_file_Radish,0.9992568
+tr|A0A251R5Y8|A0A251R5Y8_PRUPE Root meristem growth factor 8 OS=Prunus persica OX=3760 GN=PRUPE_1G293600 PE=4 SV=1,fasta_file_prunus,0.99925524
+tr|I1LUL0|I1LUL0_SOYBN CLAVATA3/ESR (CLE)-related protein NIC1 OS=Glycine max OX=3847 GN=NIC1 PE=4 SV=2,fasta_file_soybean,0.9992387
+tr|A0A6J0M4Y9|A0A6J0M4Y9_RAPSA Protein GOLVEN 6-like isoform X2 OS=Raphanus sativus OX=3726 GN=LOC108839052 PE=4 SV=2,fasta_file_Radish,0.9992337
+tr|A0A6J0MCB9|A0A6J0MCB9_RAPSA CLAVATA3/ESR (CLE)-related protein 40 OS=Raphanus sativus OX=3726 GN=LOC108840866 PE=4 SV=2,fasta_file_Radish,0.9992279
+tr|D7TN39|D7TN39_VITVI Root meristem growth factor 6 OS=Vitis vinifera OX=29760 GN=VIT_02s0154g00380 PE=4 SV=1,fasta_file_vitis,0.99922705
+tr|A0A251NRE9|A0A251NRE9_PRUPE Root meristem growth factor 9 OS=Prunus persica OX=3760 GN=PRUPE_6G166000 PE=4 SV=1,fasta_file_prunus,0.9992036
+tr|A0A6J0M706|A0A6J0M706_RAPSA Protein GOLVEN 6-like isoform X1 OS=Raphanus sativus OX=3726 GN=LOC108839052 PE=4 SV=2,fasta_file_Radish,0.9991935
+sp|Q3EDH8|CLE3_ARATH CLAVATA3/ESR (CLE)-related protein 3 OS=Arabidopsis thaliana OX=3702 GN=CLE3 PE=2 SV=1,fasta_file_Arabidopsis,0.9991622
+tr|A0A9W3DHP7|A0A9W3DHP7_RAPSA Protein GOLVEN 6-like isoform X4 OS=Raphanus sativus OX=3726 GN=LOC108839052 PE=4 SV=1,fasta_file_Radish,0.9991304
+sp|O49519|CLE2_ARATH CLAVATA3/ESR (CLE)-related protein 2 OS=Arabidopsis thaliana OX=3702 GN=CLE2 PE=1 SV=1,fasta_file_Arabidopsis,0.99912685
+sp|Q9SI57|GLV6_ARATH Protein GOLVEN 6 OS=Arabidopsis thaliana OX=3702 GN=GLV6 PE=2 SV=1,fasta_file_Arabidopsis,0.9991228
+tr|V7BZ59|V7BZ59_PHAVU CLAVATA3/ESR (CLE)-related protein 25 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_004G023800g PE=4 SV=1,fasta_file_bean,0.99911195
+tr|A0A9W3DHX0|A0A9W3DHX0_RAPSA Protein GOLVEN 6-like isoform X3 OS=Raphanus sativus OX=3726 GN=LOC108839052 PE=4 SV=1,fasta_file_Radish,0.99908483
+sp|Q9LXU0|CLE40_ARATH CLAVATA3/ESR (CLE)-related protein 40 OS=Arabidopsis thaliana OX=3702 GN=CLE40 PE=2 SV=1,fasta_file_Arabidopsis,0.9990527
+tr|E9L581|E9L581_SOYBN CLE-related protein RIC2 OS=Glycine max OX=3847 GN=RIC2 PE=3 SV=1,fasta_file_soybean,0.9990414
+sp|Q6NNL3|GLV4_ARATH Protein GOLVEN 4 OS=Arabidopsis thaliana OX=3702 GN=GLV4 PE=2 SV=1,fasta_file_Arabidopsis,0.9989766
+tr|A0A9W3CE78|A0A9W3CE78_RAPSA Protein GOLVEN 6-like isoform X3 OS=Raphanus sativus OX=3726 GN=LOC108826869 PE=4 SV=1,fasta_file_Radish,0.99894685
+sp|Q8LFL4|CLE25_ARATH CLAVATA3/ESR (CLE)-related protein 25 OS=Arabidopsis thaliana OX=3702 GN=CLE25 PE=2 SV=1,fasta_file_Arabidopsis,0.99894184
+sp|O24567|ESR3_MAIZE CLAVATA3/ESR (CLE)-related protein ESR3 OS=Zea mays OX=4577 GN=ESR3 PE=1 SV=1,fasta_file_mays,0.9989316
+tr|A0A9W3CM70|A0A9W3CM70_RAPSA Protein GOLVEN 3-like OS=Raphanus sativus OX=3726 GN=LOC108807925 PE=4 SV=1,fasta_file_Radish,0.9987501
+sp|Q3E880-2|GLV11_ARATH Isoform 2 of Protein GOLVEN 11 OS=Arabidopsis thaliana OX=3702 GN=GLV11,fasta_file_Arabidopsis,0.99874425
+tr|Q3E6N8|Q3E6N8_ARATH CLAVATA3 OS=Arabidopsis thaliana OX=3702 GN=CLV3 PE=3 SV=1,fasta_file_Arabidopsis,0.99870646
+sp|Q9LI64|GLV3_ARATH Protein GOLVEN 3 OS=Arabidopsis thaliana OX=3702 GN=GLV3 PE=1 SV=2,fasta_file_Arabidopsis,0.99868447
+tr|A0A6J0JSW8|A0A6J0JSW8_RAPSA Protein GOLVEN 6-like OS=Raphanus sativus OX=3726 GN=LOC108811105 PE=4 SV=1,fasta_file_Radish,0.9986368
+tr|A0A6J0NX92|A0A6J0NX92_RAPSA Protein IDA-LIKE 4 OS=Raphanus sativus OX=3726 GN=LOC108860005 PE=4 SV=1,fasta_file_Radish,0.99855286
+tr|A0A1P8AUC9|A0A1P8AUC9_ARATH Root meristem growth factor-like protein OS=Arabidopsis thaliana OX=3702 GN=RGF2 PE=4 SV=1,fasta_file_Arabidopsis,0.99850047
+tr|A0A9W3D573|A0A9W3D573_RAPSA CLAVATA3/ESR (CLE)-related protein 2 OS=Raphanus sativus OX=3726 GN=LOC130507958 PE=3 SV=1,fasta_file_Radish,0.9984555
+tr|A0A1P8B327|A0A1P8B327_ARATH CLAVATA3/ESR-RELATED 5 OS=Arabidopsis thaliana OX=3702 GN=CLE5 PE=3 SV=1,fasta_file_Arabidopsis,0.9983803
+tr|A0A6J0JPL3|A0A6J0JPL3_RAPSA Protein IDA-LIKE 4-like OS=Raphanus sativus OX=3726 GN=LOC108809997 PE=4 SV=1,fasta_file_Radish,0.99837273
+tr|I1JBU5|I1JBU5_SOYBN CLAVATA3/ESR (CLE)-related protein 25 OS=Glycine max OX=3847 GN=LOC100305911 PE=4 SV=1,fasta_file_soybean,0.99836725
+tr|A0A6J0LRY3|A0A6J0LRY3_RAPSA CLAVATA3/ESR (CLE)-related protein 25 OS=Raphanus sativus OX=3726 GN=LOC108833148 PE=4 SV=1,fasta_file_Radish,0.9983644
+tr|F4J5G8|F4J5G8_ARATH Root meristem growth factor-like protein OS=Arabidopsis thaliana OX=3702 GN=RGF4 PE=4 SV=2,fasta_file_Arabidopsis,0.9983438
+tr|A0A9W3DRW7|A0A9W3DRW7_RAPSA Protein GOLVEN 9 OS=Raphanus sativus OX=3726 GN=LOC108857869 PE=4 SV=1,fasta_file_Radish,0.9983352
+tr|A0A6J0L690|A0A6J0L690_RAPSA Protein GOLVEN 6-like isoform X2 OS=Raphanus sativus OX=3726 GN=LOC108826869 PE=4 SV=1,fasta_file_Radish,0.9983082
+tr|A0A9W3CED4|A0A9W3CED4_RAPSA Protein GOLVEN 6-like isoform X4 OS=Raphanus sativus OX=3726 GN=LOC108826869 PE=4 SV=1,fasta_file_Radish,0.9983082
+tr|A0A9W3CE81|A0A9W3CE81_RAPSA Protein GOLVEN 6-like isoform X1 OS=Raphanus sativus OX=3726 GN=LOC108826869 PE=4 SV=1,fasta_file_Radish,0.9983082
+tr|D7TNI7|D7TNI7_VITVI CLAVATA3/ESR (CLE)-related protein 25 OS=Vitis vinifera OX=29760 GN=VIT_01s0026g01090 PE=4 SV=1,fasta_file_vitis,0.99817
+sp|Q8LDN4|CLE46_ARATH CLAVATA3/ESR (CLE)-related protein 46 OS=Arabidopsis thaliana OX=3702 GN=CLE46 PE=3 SV=1,fasta_file_Arabidopsis,0.9980046
+tr|A0A6J0L5N5|A0A6J0L5N5_RAPSA CLAVATA3/ESR (CLE)-related protein 12-like OS=Raphanus sativus OX=3726 GN=LOC108826002 PE=3 SV=2,fasta_file_Radish,0.99775416
+sp|Q8S8N1|CLE7_ARATH CLAVATA3/ESR (CLE)-related protein 7 OS=Arabidopsis thaliana OX=3702 GN=CLE7 PE=2 SV=1,fasta_file_Arabidopsis,0.99765813
+tr|C6SX48|C6SX48_SOYBN CLE27 protein OS=Glycine max OX=3847 GN=LOC100305911 PE=2 SV=1,fasta_file_soybean,0.9976458
+tr|A0A6J0P0L4|A0A6J0P0L4_RAPSA LOW QUALITY PROTEIN: CLAVATA3/ESR (CLE)-related protein 3 OS=Raphanus sativus OX=3726 GN=LOC108860062 PE=4 SV=2,fasta_file_Radish,0.99762684
+tr|A0A6J0JPB5|A0A6J0JPB5_RAPSA CLAVATA3/ESR (CLE)-related protein 25 OS=Raphanus sativus OX=3726 GN=LOC108809875 PE=4 SV=1,fasta_file_Radish,0.9974879
+tr|A0A6J0NXW3|A0A6J0NXW3_RAPSA Protein GOLVEN 2 OS=Raphanus sativus OX=3726 GN=LOC108860080 PE=4 SV=1,fasta_file_Radish,0.9974669
+tr|A0A6J0M0Y3|A0A6J0M0Y3_RAPSA Precursor of CEP1 OS=Raphanus sativus OX=3726 GN=LOC108837116 PE=4 SV=1,fasta_file_Radish,0.99738747
+tr|A0A6J0K9L6|A0A6J0K9L6_RAPSA Protein IDA-LIKE 3 OS=Raphanus sativus OX=3726 GN=LOC108816207 PE=4 SV=1,fasta_file_Radish,0.9971336
+tr|A0A6J0KQ39|A0A6J0KQ39_RAPSA Precursor of CEP14 OS=Raphanus sativus OX=3726 GN=LOC108821152 PE=4 SV=1,fasta_file_Radish,0.9970578
+tr|A0A804UMK1|A0A804UMK1_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=3 SV=1,fasta_file_mays,0.99704415
+sp|Q6DUW7|IDL3_ARATH Protein IDA-LIKE 3 OS=Arabidopsis thaliana OX=3702 GN=IDL3 PE=1 SV=1,fasta_file_Arabidopsis,0.99703
+tr|I1J5H3|I1J5H3_SOYBN CLAVATA3/ESR (CLE)-related protein 25 OS=Glycine max OX=3847 GN=GLYMA_01G038900 PE=4 SV=1,fasta_file_soybean,0.9968887
+tr|V7AZA9|V7AZA9_PHAVU Root meristem growth factor 9 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_009G138200g PE=4 SV=1,fasta_file_bean,0.9966041
+tr|A0A6J0NDR3|A0A6J0NDR3_RAPSA CLAVATA3/ESR (CLE)-related protein 7 OS=Raphanus sativus OX=3726 GN=LOC108853737 PE=3 SV=1,fasta_file_Radish,0.99653184
+tr|A0A6J0P3C1|A0A6J0P3C1_RAPSA Protein IDA-LIKE 4-like OS=Raphanus sativus OX=3726 GN=LOC108861110 PE=4 SV=1,fasta_file_Radish,0.9956376
+tr|A0A6J0P0D4|A0A6J0P0D4_RAPSA Root meristem growth factor 10-like OS=Raphanus sativus OX=3726 GN=LOC108860613 PE=4 SV=2,fasta_file_Radish,0.9953532
+tr|A0A6J0MV52|A0A6J0MV52_RAPSA Protein IDA-LIKE 3 OS=Raphanus sativus OX=3726 GN=LOC108847560 PE=4 SV=1,fasta_file_Radish,0.9950956
+tr|A0A6J0MHM4|A0A6J0MHM4_RAPSA CLAVATA3/ESR (CLE)-related protein 1-like OS=Raphanus sativus OX=3726 GN=LOC108843041 PE=3 SV=2,fasta_file_Radish,0.9949757
+sp|B3H5Q2|GLV8_ARATH Protein GOLVEN 8 OS=Arabidopsis thaliana OX=3702 GN=GLV8 PE=2 SV=1,fasta_file_Arabidopsis,0.9946759
+tr|A0A6J0JT23|A0A6J0JT23_RAPSA Protein GOLVEN 3-like OS=Raphanus sativus OX=3726 GN=LOC108811177 PE=4 SV=2,fasta_file_Radish,0.9940309
+sp|Q3ECH9|CLE18_ARATH CLAVATA3/ESR (CLE)-related protein 18 OS=Arabidopsis thaliana OX=3702 GN=CLE18 PE=2 SV=1,fasta_file_Arabidopsis,0.9934529
+tr|A0A6J0N7T8|A0A6J0N7T8_RAPSA CLAVATA3/ESR (CLE)-related protein 25 OS=Raphanus sativus OX=3726 GN=LOC108851777 PE=4 SV=1,fasta_file_Radish,0.99335164
+tr|V7BPV2|V7BPV2_PHAVU Precursor of CEP14 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_006G173000g PE=4 SV=1,fasta_file_bean,0.9921942
+tr|A0A9W3BRF8|A0A9W3BRF8_RAPSA Protein GOLVEN 9-like OS=Raphanus sativus OX=3726 GN=LOC130495019 PE=4 SV=1,fasta_file_Radish,0.99112743
+tr|A0A6J0L0G5|A0A6J0L0G5_RAPSA CLAVATA3/ESR (CLE)-related protein 3-like OS=Raphanus sativus OX=3726 GN=LOC108824362 PE=3 SV=1,fasta_file_Radish,0.99089456
+tr|A0A6J0NED7|A0A6J0NED7_RAPSA Protein IDA-LIKE 1 OS=Raphanus sativus OX=3726 GN=LOC108853268 PE=4 SV=2,fasta_file_Radish,0.99028885
+sp|O24572|ESR2C_MAIZE CLAVATA3/ESR (CLE)-related protein ESR2-C (Fragment) OS=Zea mays OX=4577 GN=ESR2C PE=2 SV=1,fasta_file_mays,0.98962885
+sp|Q52K95|PCP14_ARATH Precursor of CEP14 OS=Arabidopsis thaliana OX=3702 GN=CEP14 PE=2 SV=1,fasta_file_Arabidopsis,0.9893093
+sp|F4KB79|GLV9_ARATH Protein GOLVEN 9 OS=Arabidopsis thaliana OX=3702 GN=GLV9 PE=2 SV=1,fasta_file_Arabidopsis,0.98905575
+tr|A0A6J0JVG0|A0A6J0JVG0_RAPSA Protein GOLVEN 7 OS=Raphanus sativus OX=3726 GN=LOC108811208 PE=4 SV=2,fasta_file_Radish,0.9885245
+tr|I1K422|I1K422_SOYBN Precursor of CEP14 OS=Glycine max OX=3847 GN=GLYMA_05G161100 PE=4 SV=1,fasta_file_soybean,0.986684
+sp|P0DN96|PCEP7_ARATH Precursor of CEP7 OS=Arabidopsis thaliana OX=3702 GN=CEP7 PE=2 SV=1,fasta_file_Arabidopsis,0.98444855
+tr|A0A6J0JRY2|A0A6J0JRY2_RAPSA Protein IDA-LIKE 1-like OS=Raphanus sativus OX=3726 GN=LOC108810728 PE=4 SV=1,fasta_file_Radish,0.9812267
+sp|O22882|PCP15_ARATH Precursor of CEP15 OS=Arabidopsis thaliana OX=3702 GN=CEP15 PE=2 SV=1,fasta_file_Arabidopsis,0.98093235
+tr|A0A0R0HM21|A0A0R0HM21_SOYBN Precursor of CEP9 OS=Glycine max OX=3847 GN=GLYMA_11G057200 PE=3 SV=1,fasta_file_soybean,0.9807643
+sp|Q058G9|PCEP5_ARATH Precursor of CEP5 OS=Arabidopsis thaliana OX=3702 GN=CEP5 PE=1 SV=1,fasta_file_Arabidopsis,0.9806982
+tr|A0A6J0LEQ7|A0A6J0LEQ7_RAPSA CLAVATA3/ESR (CLE)-related protein 1-like OS=Raphanus sativus OX=3726 GN=LOC108829399 PE=4 SV=1,fasta_file_Radish,0.9800867
+tr|I1M1Q7|I1M1Q7_SOYBN Precursor of CEP14 OS=Glycine max OX=3847 GN=GLYMA_13G226600 PE=4 SV=1,fasta_file_soybean,0.9799535
+tr|A0A7I4DXF1|A0A7I4DXF1_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 PE=3 SV=1,fasta_file_physcomitrium,0.9793591
+tr|A0A6J0L791|A0A6J0L791_RAPSA Protein IDA-LIKE 2 OS=Raphanus sativus OX=3726 GN=LOC108826485 PE=4 SV=1,fasta_file_Radish,0.9787821
+sp|Q6DUW9|IDL2_ARATH Protein IDA-LIKE 2 OS=Arabidopsis thaliana OX=3702 GN=IDL2 PE=1 SV=1,fasta_file_Arabidopsis,0.9743902
+sp|P0DN97|PCEP8_ARATH Precursor of CEP8 OS=Arabidopsis thaliana OX=3702 GN=CEP8 PE=2 SV=1,fasta_file_Arabidopsis,0.9737212
+tr|A0A6J0LZG0|A0A6J0LZG0_RAPSA Precursor of CEP14-like OS=Raphanus sativus OX=3726 GN=LOC108837018 PE=4 SV=1,fasta_file_Radish,0.9717414
+tr|A0A1P8B471|A0A1P8B471_ARATH Root meristem growth factor OS=Arabidopsis thaliana OX=3702 GN=RGF6 PE=4 SV=1,fasta_file_Arabidopsis,0.97012156
+tr|K7KR36|K7KR36_SOYBN Root meristem growth factor 9 OS=Glycine max OX=3847 GN=GLYMA_05G186300 PE=4 SV=1,fasta_file_soybean,0.9686499
+sp|Q8L8Y3|PCEP1_ARATH Precursor of CEP1 OS=Arabidopsis thaliana OX=3702 GN=CEP1 PE=1 SV=1,fasta_file_Arabidopsis,0.9674261
+tr|K7L653|K7L653_SOYBN Precursor of CEP14 OS=Glycine max OX=3847 GN=GLYMA_08G118500 PE=4 SV=1,fasta_file_soybean,0.96707046
+tr|A0A9W3DLC0|A0A9W3DLC0_RAPSA CLAVATA3/ESR (CLE)-related protein 43 OS=Raphanus sativus OX=3726 GN=LOC130511469 PE=4 SV=1,fasta_file_Radish,0.96457326
+tr|A0A6J0JW07|A0A6J0JW07_RAPSA Precursor of CEP5 OS=Raphanus sativus OX=3726 GN=LOC108811367 PE=3 SV=1,fasta_file_Radish,0.96094644
+tr|A0A9W3CMV9|A0A9W3CMV9_RAPSA CLAVATA3/ESR (CLE)-related protein 1-like OS=Raphanus sativus OX=3726 GN=LOC130502009 PE=4 SV=1,fasta_file_Radish,0.9587589
+tr|A0A6J0LV96|A0A6J0LV96_RAPSA Precursor of CEP15-like OS=Raphanus sativus OX=3726 GN=LOC108835208 PE=4 SV=1,fasta_file_Radish,0.9560396
+tr|A0A9W3CWM4|A0A9W3CWM4_RAPSA Protein GOLVEN 3-like OS=Raphanus sativus OX=3726 GN=LOC130505325 PE=4 SV=1,fasta_file_Radish,0.95398843
+sp|Q29PV4|IDL1_ARATH Protein IDA-LIKE 1 OS=Arabidopsis thaliana OX=3702 GN=IDL1 PE=1 SV=1,fasta_file_Arabidopsis,0.95342803
+tr|A0A1D6JFD4|A0A1D6JFD4_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=LOC100384386 PE=3 SV=1,fasta_file_mays,0.9534104
+tr|A0A6J0L430|A0A6J0L430_RAPSA LOW QUALITY PROTEIN: CLAVATA3/ESR (CLE)-related protein 46 OS=Raphanus sativus OX=3726 GN=LOC108826060 PE=4 SV=2,fasta_file_Radish,0.947477
+tr|A0A804RMM6|A0A804RMM6_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=LOC100384386 PE=3 SV=1,fasta_file_mays,0.9281334
+sp|Q6DUW6|IDL4_ARATH Protein IDA-LIKE 4 OS=Arabidopsis thaliana OX=3702 GN=IDL4 PE=2 SV=1,fasta_file_Arabidopsis,0.9258161
+tr|A0A9W3DKB5|A0A9W3DKB5_RAPSA Precursor of CEP9-like OS=Raphanus sativus OX=3726 GN=LOC130511318 PE=3 SV=1,fasta_file_Radish,0.9256928
+tr|A0A9W3DK90|A0A9W3DK90_RAPSA Precursor of CEP9-like OS=Raphanus sativus OX=3726 GN=LOC130511317 PE=4 SV=1,fasta_file_Radish,0.914206
+tr|A0A2K1IG73|A0A2K1IG73_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=PHYPA_028867 PE=3 SV=1,fasta_file_physcomitrium,0.89323914
+tr|A0A2H1ZEG5|A0A2H1ZEG5_ARATH Inflorescence deficient in abscission (IDA)-like 5 OS=Arabidopsis thaliana OX=3702 GN=IDL5 PE=4 SV=1,fasta_file_Arabidopsis,0.88857865
+tr|A0A6J0KQA2|A0A6J0KQA2_RAPSA Precursor of CEP13 OS=Raphanus sativus OX=3726 GN=LOC108821633 PE=4 SV=1,fasta_file_Radish,0.8599717
+tr|A0A9W3DJW9|A0A9W3DJW9_RAPSA Precursor of CEP9-like OS=Raphanus sativus OX=3726 GN=LOC130511315 PE=3 SV=1,fasta_file_Radish,0.85589904
+tr|V7CCL2|V7CCL2_PHAVU Precursor of CEP9 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_003G245100g PE=3 SV=1,fasta_file_bean,0.8226123
+sp|Q6DUW8|IDL5_ARATH Protein IDA-LIKE 5 OS=Arabidopsis thaliana OX=3702 GN=IDL5 PE=2 SV=2,fasta_file_Arabidopsis,0.82006586
+tr|A0A1P8B1K2|A0A1P8B1K2_ARATH Epidermal patterning factor-like protein OS=Arabidopsis thaliana OX=3702 GN=CHAL PE=3 SV=1,fasta_file_Arabidopsis,0.8064545
+tr|A0A2K1KFD3|A0A2K1KFD3_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=PHYPA_008857 PE=3 SV=1,fasta_file_physcomitrium,0.80490834
+tr|A0A6J0LMP8|A0A6J0LMP8_RAPSA Precursor of CEP15 OS=Raphanus sativus OX=3726 GN=LOC108832162 PE=4 SV=2,fasta_file_Radish,0.79263675
+tr|F6H4L8|F6H4L8_VITVI Precursor of CEP9 OS=Vitis vinifera OX=29760 GN=VIT_07s0031g00900 PE=3 SV=1,fasta_file_vitis,0.79248476
+tr|A0A6J0JL57|A0A6J0JL57_RAPSA Precursor of CEP4-like OS=Raphanus sativus OX=3726 GN=LOC108808757 PE=4 SV=1,fasta_file_Radish,0.78893167
+sp|Q3ECM0|PCEP2_ARATH Precursor of CEP2 OS=Arabidopsis thaliana OX=3702 GN=CEP2 PE=2 SV=1,fasta_file_Arabidopsis,0.77971137
+tr|M5VNM5|M5VNM5_PRUPE Protein IDA-LIKE 2 OS=Prunus persica OX=3760 GN=PRUPE_8G024400 PE=4 SV=1,fasta_file_prunus,0.7772466
+tr|A0A2K1L9S7|A0A2K1L9S7_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112280042 PE=3 SV=1,fasta_file_physcomitrium,0.77651286
+tr|A0A6J0NDV7|A0A6J0NDV7_RAPSA Precursor of CEP4 OS=Raphanus sativus OX=3726 GN=LOC108853743 PE=4 SV=1,fasta_file_Radish,0.7721767
+tr|A0A804MYE0|A0A804MYE0_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=LOC100501067 PE=3 SV=1,fasta_file_mays,0.7464869
+sp|Q1PEY6|EPFL6_ARATH EPIDERMAL PATTERNING FACTOR-like protein 6 OS=Arabidopsis thaliana OX=3702 GN=EPFL6 PE=1 SV=1,fasta_file_Arabidopsis,0.7422078
+tr|A0A6J0MQA5|A0A6J0MQA5_RAPSA Precursor of CEP4 OS=Raphanus sativus OX=3726 GN=LOC108845361 PE=4 SV=1,fasta_file_Radish,0.7056963
+tr|K7LC64|K7LC64_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_09G065100 PE=3 SV=1,fasta_file_soybean,0.68056613
+tr|A0A1D6M6J0|A0A1D6M6J0_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d038469 PE=3 SV=1,fasta_file_mays,0.66200095
+tr|A0A2K1IIX3|A0A2K1IIX3_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112275713 PE=3 SV=1,fasta_file_physcomitrium,0.64801335
+tr|Q9FLC4|Q9FLC4_ARATH Gb|AAF01528.1 OS=Arabidopsis thaliana OX=3702 GN=IDL6 PE=4 SV=1,fasta_file_Arabidopsis,0.60758764
+tr|A0A6J0JRS8|A0A6J0JRS8_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108810804 PE=3 SV=1,fasta_file_Radish,0.6058979
+tr|V7B2N5|V7B2N5_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_009G230900g PE=3 SV=1,fasta_file_bean,0.6046686
+tr|A0A6J0NSF7|A0A6J0NSF7_RAPSA Precursor of CEP13 OS=Raphanus sativus OX=3726 GN=LOC108857847 PE=4 SV=1,fasta_file_Radish,0.5797167
+tr|A0A2K1II59|A0A2K1II59_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=PHYPA_027655 PE=3 SV=1,fasta_file_physcomitrium,0.56225693
+sp|P0DN98|PCP11_ARATH Precursor of CEP11 OS=Arabidopsis thaliana OX=3702 GN=CEP11 PE=2 SV=1,fasta_file_Arabidopsis,0.56198347
+tr|A0A6J0M6F8|A0A6J0M6F8_RAPSA Precursor of CEP11 OS=Raphanus sativus OX=3726 GN=LOC108839215 PE=3 SV=2,fasta_file_Radish,0.52333224
+tr|A0A804NXN3|A0A804NXN3_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=3 SV=1,fasta_file_mays,0.51264423
+tr|V7CCQ8|V7CCQ8_PHAVU Precursor of CEP9 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_003G245300g PE=3 SV=1,fasta_file_bean,0.47047147
+tr|A0A2K1J6Q9|A0A2K1J6Q9_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112293265 PE=3 SV=1,fasta_file_physcomitrium,0.42310986
+tr|A0A251QRJ6|A0A251QRJ6_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_1G020800 PE=3 SV=1,fasta_file_prunus,0.4196825
+tr|A0A6J0JTE1|A0A6J0JTE1_RAPSA Precursor of CEP3-like OS=Raphanus sativus OX=3726 GN=LOC108811418 PE=4 SV=1,fasta_file_Radish,0.41158444
+tr|A0A6J0M3E3|A0A6J0M3E3_RAPSA Precursor of CEP6 OS=Raphanus sativus OX=3726 GN=LOC108838054 PE=3 SV=1,fasta_file_Radish,0.40711263
+tr|F6H717|F6H717_VITVI Root meristem growth factor 9 OS=Vitis vinifera OX=29760 GN=VIT_05s0077g00790 PE=4 SV=1,fasta_file_vitis,0.40098944
+tr|A0A6J0L7T9|A0A6J0L7T9_RAPSA Precursor of CEP6 OS=Raphanus sativus OX=3726 GN=LOC108826682 PE=3 SV=1,fasta_file_Radish,0.39313516
+sp|Q9FZ54|PCP13_ARATH Precursor of CEP13 OS=Arabidopsis thaliana OX=3702 GN=CEP13 PE=2 SV=1,fasta_file_Arabidopsis,0.36807588
+tr|A0A251NEG4|A0A251NEG4_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_7G206500 PE=3 SV=1,fasta_file_prunus,0.34314287
+tr|A0A804M9Q3|A0A804M9Q3_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=3 SV=1,fasta_file_mays,0.3215373
+tr|A0A1D6DX28|A0A1D6DX28_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d002144 PE=3 SV=1,fasta_file_mays,0.31797054
+sp|O80460|PCEP3_ARATH Precursor of CEP3 OS=Arabidopsis thaliana OX=3702 GN=CEP3 PE=1 SV=1,fasta_file_Arabidopsis,0.31661177
+tr|F4IMT0|F4IMT0_ARATH Epidermal patterning factor-like protein OS=Arabidopsis thaliana OX=3702 GN=CHAL PE=3 SV=1,fasta_file_Arabidopsis,0.31058818
+tr|A0A7I4B7Z6|A0A7I4B7Z6_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112294386 PE=3 SV=1,fasta_file_physcomitrium,0.3000017
+tr|A0A3Q7FYV9|A0A3Q7FYV9_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 GN=LOC101245916 PE=3 SV=1,fasta_file_tomatoes,0.29999822
+tr|A0A6J0N6S7|A0A6J0N6S7_RAPSA Precursor of CEP3 OS=Raphanus sativus OX=3726 GN=LOC108851383 PE=4 SV=2,fasta_file_Radish,0.28780183
+tr|A9TM75|A9TM75_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=PHYPA_007530 PE=3 SV=1,fasta_file_physcomitrium,0.27506125
+sp|B3H5A9|PCEP6_ARATH Precursor of CEP6 OS=Arabidopsis thaliana OX=3702 GN=CEP6 PE=1 SV=1,fasta_file_Arabidopsis,0.26690996
+tr|A0A2K1L1C9|A0A2K1L1C9_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112273505 PE=3 SV=1,fasta_file_physcomitrium,0.26456326
+tr|V7BZH2|V7BZH2_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_005G157900g PE=3 SV=1,fasta_file_bean,0.24727504
+sp|Q9T068|EPFL2_ARATH EPIDERMAL PATTERNING FACTOR-like protein 2 OS=Arabidopsis thaliana OX=3702 GN=EPFL2 PE=2 SV=1,fasta_file_Arabidopsis,0.21677971
+tr|A0A1S3BBM2|A0A1S3BBM2_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103488159 PE=3 SV=1,fasta_file_melon,0.21439181
+tr|A0A3Q7JIQ5|A0A3Q7JIQ5_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.20101917
+tr|K7MQ42|K7MQ42_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_18G054500 PE=3 SV=1,fasta_file_soybean,0.1999926
+tr|A0A6J0MB10|A0A6J0MB10_RAPSA Protein IDA-like OS=Raphanus sativus OX=3726 GN=LOC108840947 PE=4 SV=1,fasta_file_Radish,0.19479027
+tr|K7KPR4|K7KPR4_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_11G160600 PE=3 SV=1,fasta_file_soybean,0.17483073
+tr|A0A1S3B8V6|A0A1S3B8V6_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103487443 PE=3 SV=1,fasta_file_melon,0.1430832
+tr|B4G1R7|B4G1R7_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=2 SV=1,fasta_file_mays,0.13853641
+tr|C4J0Q9|C4J0Q9_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=LOC100501067 PE=2 SV=1,fasta_file_mays,0.138473
+tr|A0A7I4CE42|A0A7I4CE42_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112275713 PE=3 SV=1,fasta_file_physcomitrium,0.1372159
+sp|Q8LAD7|IDA_ARATH Protein IDA OS=Arabidopsis thaliana OX=3702 GN=IDA PE=1 SV=1,fasta_file_Arabidopsis,0.13384433
+tr|V7BFM5|V7BFM5_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_007G061300g PE=3 SV=1,fasta_file_bean,0.1229876
+tr|A0A6J0KQ37|A0A6J0KQ37_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108821148 PE=3 SV=2,fasta_file_Radish,0.11986773
+sp|Q5S502|PCP16_ARATH Precursor of CEP16 OS=Arabidopsis thaliana OX=3702 GN=CEP16 PE=3 SV=1,fasta_file_Arabidopsis,0.11920364
+tr|V7D2D2|V7D2D2_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_001G253100g PE=3 SV=1,fasta_file_bean,0.117713824
+tr|D7SJK7|D7SJK7_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_06s0004g07880 PE=3 SV=1,fasta_file_vitis,0.11769341
+tr|V7CNW1|V7CNW1_PHAVU Protein IDA-LIKE 2 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_002G270200g PE=4 SV=1,fasta_file_bean,0.11692678
+tr|A0A9W3DBU7|A0A9W3DBU7_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108845436 PE=3 SV=1,fasta_file_Radish,0.11333031
+tr|A0A7I4BRV4|A0A7I4BRV4_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112280042 PE=3 SV=1,fasta_file_physcomitrium,0.10549885
+tr|A0A2K1J3E0|A0A2K1J3E0_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=LOC112294386 PE=3 SV=1,fasta_file_physcomitrium,0.1013212
+tr|V7AZQ4|V7AZQ4_PHAVU Protein IDA-LIKE 2 OS=Phaseolus vulgaris OX=3885 GN=PHAVU_009G148100g PE=4 SV=1,fasta_file_bean,0.09764082
+tr|A0A6J0MB20|A0A6J0MB20_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108841314 PE=3 SV=1,fasta_file_Radish,0.09006694
+tr|A0A251NK82|A0A251NK82_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_6G043000 PE=3 SV=1,fasta_file_prunus,0.08602188
+tr|K7KR52|K7KR52_SOYBN Protein IDA-LIKE 2 OS=Glycine max OX=3847 GN=GLYMA_05G189500 PE=4 SV=1,fasta_file_soybean,0.082631424
+tr|A0A6J0L5X4|A0A6J0L5X4_RAPSA Protein IDA OS=Raphanus sativus OX=3726 GN=LOC108826711 PE=4 SV=1,fasta_file_Radish,0.08197281
+tr|A0A6J0KLS6|A0A6J0KLS6_RAPSA Precursor of CEP16 OS=Raphanus sativus OX=3726 GN=LOC108820356 PE=4 SV=1,fasta_file_Radish,0.0801852
+tr|I1KTF8|I1KTF8_SOYBN Protein IDA-LIKE 2 OS=Glycine max OX=3847 GN=GLYMA_08G147100 PE=4 SV=1,fasta_file_soybean,0.07991078
+tr|A0A804M382|A0A804M382_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=3 SV=1,fasta_file_mays,0.076993205
+tr|A0A6J0LH44|A0A6J0LH44_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108830455 PE=3 SV=2,fasta_file_Radish,0.07691683
+tr|A0A0R0GFH2|A0A0R0GFH2_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_14G203100 PE=3 SV=1,fasta_file_soybean,0.072627455
+tr|A0A7I4BZ98|A0A7I4BZ98_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 PE=3 SV=1,fasta_file_physcomitrium,0.07131172
+tr|I1K4H9|I1K4H9_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_05G176700 PE=3 SV=1,fasta_file_soybean,0.059642956
+tr|I1LE16|I1LE16_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_10G244500 PE=3 SV=1,fasta_file_soybean,0.050412312
+tr|V7BP97|V7BP97_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_006G076700g PE=3 SV=1,fasta_file_bean,0.04684404
+tr|D7T735|D7T735_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_05s0020g04050 PE=3 SV=1,fasta_file_vitis,0.04268857
+tr|A0A6J0P060|A0A6J0P060_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108861063 PE=3 SV=2,fasta_file_Radish,0.0423648
+tr|A0A2R6WP98|A0A2R6WP98_MARPO Epidermal patterning factor-like protein OS=Marchantia polymorpha OX=3197 GN=MARPO_0069s0003 PE=3 SV=1,fasta:file_marchantia,0.042096928
+tr|K7KLI8|K7KLI8_SOYBN Protein IDA-LIKE 2 OS=Glycine max OX=3847 GN=GLYMA_04G215100 PE=4 SV=1,fasta_file_soybean,0.0409676
+tr|M5W2Q5|M5W2Q5_PRUPE Protein IDA-LIKE 2 OS=Prunus persica OX=3760 GN=PRUPE_6G159700 PE=4 SV=1,fasta_file_prunus,0.040172245
+tr|C6SZ30|C6SZ30_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_08G134100 PE=2 SV=1,fasta_file_soybean,0.038029283
+tr|I1NGJ5|I1NGJ5_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_20G149900 PE=3 SV=1,fasta_file_soybean,0.03767715
+tr|A0A1S3AWH2|A0A1S3AWH2_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103483678 PE=3 SV=1,fasta_file_melon,0.03650235
+tr|A0A1D6KGU8|A0A1D6KGU8_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d031197 PE=3 SV=1,fasta_file_mays,0.034131162
+tr|A0A2R6XEK0|A0A2R6XEK0_MARPO Epidermal patterning factor-like protein OS=Marchantia polymorpha OX=3197 GN=MARPO_0020s0157 PE=3 SV=1,fasta:file_marchantia,0.03353114
+tr|V7CQQ4|V7CQQ4_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_002G257600g PE=3 SV=1,fasta_file_bean,0.033411194
+sp|Q3EBM6|PCEP4_ARATH Precursor of CEP4 OS=Arabidopsis thaliana OX=3702 GN=CEP4 PE=2 SV=1,fasta_file_Arabidopsis,0.033055704
+tr|I1KBH3|I1KBH3_SOYBN Protein IDA-LIKE 2 OS=Glycine max OX=3847 GN=GLYMA_06G151100 PE=4 SV=1,fasta_file_soybean,0.03262215
+tr|A0A6J0NBN9|A0A6J0NBN9_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108852252 PE=3 SV=1,fasta_file_Radish,0.030958397
+sp|O65684|CIF2_ARATH Protein CASPARIAN STRIP INTEGRITY FACTOR 2 OS=Arabidopsis thaliana OX=3702 GN=CIF2 PE=1 SV=1,fasta_file_Arabidopsis,0.02869685
+tr|B6U780|B6U780_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d043039 PE=2 SV=1,fasta_file_mays,0.023431856
+tr|A0A804LSD8|A0A804LSD8_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=3 SV=1,fasta_file_mays,0.023142336
+tr|A0A6J0MRM0|A0A6J0MRM0_RAPSA Precursor of CEP15-like OS=Raphanus sativus OX=3726 GN=LOC108846357 PE=4 SV=1,fasta_file_Radish,0.02244327
+sp|Q84MD2|CIF1_ARATH Protein CASPARIAN STRIP INTEGRITY FACTOR 1 OS=Arabidopsis thaliana OX=3702 GN=CIF1 PE=1 SV=1,fasta_file_Arabidopsis,0.019648802
+tr|A0A0R0G4J2|A0A0R0G4J2_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_15G025200 PE=3 SV=1,fasta_file_soybean,0.019350681
+tr|K7M2Q4|K7M2Q4_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_13G299000 PE=3 SV=1,fasta_file_soybean,0.0187464
+tr|A0A1D6KGV0|A0A1D6KGV0_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d031199 PE=3 SV=1,fasta_file_mays,0.017907439
+tr|A0A7I4C3L4|A0A7I4C3L4_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 PE=3 SV=1,fasta_file_physcomitrium,0.017614577
+tr|K4BMX8|K4BMX8_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.015892195
+tr|A0A0R0HIF5|A0A0R0HIF5_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_11G001600 PE=3 SV=1,fasta_file_soybean,0.015606964
+tr|A0A251NTK6|A0A251NTK6_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_6G213400 PE=3 SV=1,fasta_file_prunus,0.014828514
+tr|A0A804M381|A0A804M381_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=3 SV=1,fasta_file_mays,0.01194485
+tr|M5WUI1|M5WUI1_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_3G046300 PE=3 SV=1,fasta_file_prunus,0.01154296
+tr|V7AYF0|V7AYF0_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_009G113100g PE=3 SV=1,fasta_file_bean,0.010908216
+tr|A0A1P8BBV7|A0A1P8BBV7_ARATH Epidermal patterning factor-like protein OS=Arabidopsis thaliana OX=3702 GN=ATEPFL1 PE=3 SV=1,fasta_file_Arabidopsis,0.010749518
+tr|A0A251NG88|A0A251NG88_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_7G244400 PE=3 SV=1,fasta_file_prunus,0.009896905
+tr|K7KIZ5|K7KIZ5_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_04G087500 PE=3 SV=1,fasta_file_soybean,0.009731517
+tr|K7KYX1|K7KYX1_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_07G008100 PE=3 SV=1,fasta_file_soybean,0.009592011
+tr|I1LNJ8|I1LNJ8_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_11G241100 PE=3 SV=2,fasta_file_soybean,0.009307563
+tr|K7L7K6|K7L7K6_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_08G190900 PE=3 SV=1,fasta_file_soybean,0.009197948
+tr|K7M960|K7M960_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_15G025200 PE=3 SV=1,fasta_file_soybean,0.009008939
+tr|K7LUZ8|K7LUZ8_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_12G149500 PE=3 SV=1,fasta_file_soybean,0.0088471165
+tr|A0A1S3B112|A0A1S3B112_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103484960 PE=3 SV=1,fasta_file_melon,0.0082531
+tr|K7LUZ7|K7LUZ7_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_12G149500 PE=3 SV=1,fasta_file_soybean,0.008109905
+tr|A9TP99|A9TP99_PHYPA Epidermal patterning factor-like protein OS=Physcomitrium patens OX=3218 GN=PHYPA_009545 PE=3 SV=1,fasta_file_physcomitrium,0.0080736
+tr|A0A3Q7HIZ0|A0A3Q7HIZ0_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 GN=LOC101248013 PE=3 SV=1,fasta_file_tomatoes,0.007885844
+sp|P0DN99|PCP12_ARATH Precursor of CEP12 OS=Arabidopsis thaliana OX=3702 GN=CEP12 PE=2 SV=1,fasta_file_Arabidopsis,0.0078742625
+tr|A0A1S3CDZ4|A0A1S3CDZ4_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103499797 PE=3 SV=1,fasta_file_melon,0.007734356
+tr|I1JAY7|I1JAY7_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_01G242700 PE=3 SV=1,fasta_file_soybean,0.0077186944
+tr|A0A3Q7G821|A0A3Q7G821_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.00756026
+tr|D7TCN1|D7TCN1_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_11s0016g01960 PE=3 SV=1,fasta_file_vitis,0.0074605304
+tr|M5WXF1|M5WXF1_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_3G085300 PE=3 SV=1,fasta_file_prunus,0.0070152828
+tr|K7VLY8|K7VLY8_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 GN=ZEAMMB73_Zm00001d048438 PE=3 SV=1,fasta_file_mays,0.006479217
+tr|A0A804PNG3|A0A804PNG3_MAIZE Epidermal patterning factor-like protein OS=Zea mays OX=4577 PE=4 SV=1,fasta_file_mays,0.0064649265
+tr|I1MYQ7|I1MYQ7_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_18G015900 PE=3 SV=1,fasta_file_soybean,0.0064527383
+tr|I1M5A8|I1M5A8_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_13G348600 PE=3 SV=1,fasta_file_soybean,0.0060144523
+tr|V7AVE3|V7AVE3_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_009G113100g PE=3 SV=1,fasta_file_bean,0.005182876
+tr|V7B894|V7B894_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_008G248700g PE=3 SV=1,fasta_file_bean,0.0049490165
+tr|A0A251PVA5|A0A251PVA5_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_3G046300 PE=3 SV=1,fasta_file_prunus,0.004939942
+tr|A0A251N6B3|A0A251N6B3_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_7G036700 PE=3 SV=1,fasta_file_prunus,0.0048556477
+tr|A0A1S3BMN7|A0A1S3BMN7_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103491230 PE=3 SV=1,fasta_file_melon,0.0044709938
+tr|K7LW19|K7LW19_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_12G202700 PE=3 SV=1,fasta_file_soybean,0.0040722988
+tr|K7M3M5|K7M3M5_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_13G348600 PE=3 SV=1,fasta_file_soybean,0.004058366
+tr|A0A1S3BIS6|A0A1S3BIS6_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103490030 PE=3 SV=1,fasta_file_melon,0.0038555097
+tr|I1MCF7|I1MCF7_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_15G008000 PE=3 SV=2,fasta_file_soybean,0.0035455697
+tr|V7APL1|V7APL1_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_010G137100g PE=3 SV=1,fasta_file_bean,0.0034780372
+tr|I1JHL0|I1JHL0_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=LOC100814100 PE=3 SV=1,fasta_file_soybean,0.0034538172
+sp|C4B8C4|EPFL3_ARATH EPIDERMAL PATTERNING FACTOR-like protein 3 OS=Arabidopsis thaliana OX=3702 GN=EPFL3 PE=1 SV=1,fasta_file_Arabidopsis,0.003424658
+tr|A0A251RCD7|A0A251RCD7_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_1G442900 PE=3 SV=1,fasta_file_prunus,0.0034051244
+tr|A0A251PVC3|A0A251PVC3_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_3G046300 PE=3 SV=1,fasta_file_prunus,0.0033117833
+tr|A0A1S3C0N9|A0A1S3C0N9_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103495522 PE=3 SV=1,fasta_file_melon,0.0031541414
+tr|K7LW20|K7LW20_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_12G202700 PE=3 SV=1,fasta_file_soybean,0.002833932
+tr|A0A6J0K4K7|A0A6J0K4K7_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108814499 PE=3 SV=1,fasta_file_Radish,0.00275051
+sp|Q9LFT5|EPFL1_ARATH EPIDERMAL PATTERNING FACTOR-like protein 1 OS=Arabidopsis thaliana OX=3702 GN=EPFL1 PE=1 SV=1,fasta_file_Arabidopsis,0.0021338053
+sp|Q1G3V9|EPFL8_ARATH EPIDERMAL PATTERNING FACTOR-like protein 8 OS=Arabidopsis thaliana OX=3702 GN=EPFL8 PE=1 SV=1,fasta_file_Arabidopsis,0.002010384
+tr|E0CSP5|E0CSP5_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_19s0014g03220 PE=3 SV=1,fasta_file_vitis,0.001988343
+tr|E0CNW2|E0CNW2_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_18s0001g08350 PE=3 SV=1,fasta_file_vitis,0.0019386192
+tr|F6HJL0|F6HJL0_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_00s0391g00030 PE=3 SV=1,fasta_file_vitis,0.0018763301
+tr|D7TXU6|D7TXU6_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_18s0164g00010 PE=3 SV=1,fasta_file_vitis,0.0018741507
+tr|A0A9W3CW52|A0A9W3CW52_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108841360 PE=3 SV=1,fasta_file_Radish,0.0018715113
+tr|V7BV83|V7BV83_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_005G105600g PE=3 SV=1,fasta_file_bean,0.0018664746
+tr|A0A494G9F9|A0A494G9F9_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.001858832
+tr|C6SY56|C6SY56_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_17G157200 PE=2 SV=1,fasta_file_soybean,0.0018371511
+tr|V7CJZ7|V7CJZ7_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_002G051900g PE=3 SV=1,fasta_file_bean,0.0017437614
+tr|K7KPK2|K7KPK2_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_05G109900 PE=3 SV=1,fasta_file_soybean,0.0016705865
+tr|A0A3Q7H4T3|A0A3Q7H4T3_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.0015133201
+tr|F6I7H6|F6I7H6_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_00s0386g00040 PE=3 SV=1,fasta_file_vitis,0.0014797744
+tr|A0A251NSK7|A0A251NSK7_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_6G190800 PE=3 SV=1,fasta_file_prunus,0.0013541578
+tr|A0A0R0HSW4|A0A0R0HSW4_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_10G135000 PE=3 SV=1,fasta_file_soybean,0.0013080282
+tr|A0A3Q7G5W0|A0A3Q7G5W0_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.0012426961
+tr|A0A3Q7HJ96|A0A3Q7HJ96_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.0012285619
+tr|A0A1S3C3W6|A0A1S3C3W6_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103496551 PE=3 SV=1,fasta_file_melon,0.0010620306
+tr|A0A1S3B1V9|A0A1S3B1V9_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103484886 PE=3 SV=1,fasta_file_melon,0.0010238133
+tr|A0A3Q7GWL1|A0A3Q7GWL1_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.0010108815
+tr|A0A0R0GFG3|A0A0R0GFG3_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_14G202900 PE=3 SV=1,fasta_file_soybean,0.0009992693
+tr|A0A6J0JS47|A0A6J0JS47_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108810261 PE=3 SV=1,fasta_file_Radish,0.0009573647
+tr|A0A3Q7J479|A0A3Q7J479_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.00094366865
+tr|A0A251MXV1|A0A251MXV1_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_8G144300 PE=3 SV=1,fasta_file_prunus,0.0009082966
+tr|V7CDN9|V7CDN9_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_003G165600g PE=3 SV=1,fasta_file_bean,0.00088450057
+tr|F6HIG4|F6HIG4_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_12s0059g01730 PE=3 SV=1,fasta_file_vitis,0.0008647413
+tr|A0A3Q7ID60|A0A3Q7ID60_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.0008414308
+tr|I1K9I6|I1K9I6_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_06G089200 PE=3 SV=1,fasta_file_soybean,0.0008342059
+tr|A0A1S3BZD4|A0A1S3BZD4_CUCME Epidermal patterning factor-like protein OS=Cucumis melo OX=3656 GN=LOC103494701 PE=3 SV=1,fasta_file_melon,0.00083382154
+sp|Q8S8I4|EPF1_ARATH Protein EPIDERMAL PATTERNING FACTOR 1 OS=Arabidopsis thaliana OX=3702 GN=EPF1 PE=1 SV=1,fasta_file_Arabidopsis,0.0008148569
+tr|V7CFV9|V7CFV9_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_003G231800g PE=3 SV=1,fasta_file_bean,0.00078471494
+sp|Q8LC53|EPF2_ARATH Protein EPIDERMAL PATTERNING FACTOR 2 OS=Arabidopsis thaliana OX=3702 GN=EPF2 PE=1 SV=1,fasta_file_Arabidopsis,0.00077692943
+tr|K7L7X4|K7L7X4_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_08G212100 PE=3 SV=1,fasta_file_soybean,0.0007183562
+tr|F6HXZ1|F6HXZ1_VITVI Epidermal patterning factor-like protein OS=Vitis vinifera OX=29760 GN=VIT_09s0002g01700 PE=3 SV=1,fasta_file_vitis,0.0007065608
+tr|A0A6J0KNH3|A0A6J0KNH3_RAPSA EPIDERMAL PATTERNING FACTOR-like protein 9 isoform X1 OS=Raphanus sativus OX=3726 GN=LOC108820912 PE=4 SV=1,fasta_file_Radish,0.0006821173
+tr|K7KZD9|K7KZD9_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_07G030700 PE=3 SV=1,fasta_file_soybean,0.00066156755
+tr|V7CHD9|V7CHD9_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_002G008300g PE=3 SV=1,fasta_file_bean,0.0006595644
+tr|V7AQB7|V7AQB7_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_010G155400g PE=3 SV=1,fasta_file_bean,0.00064809155
+sp|Q9LUH9|EPFL5_ARATH EPIDERMAL PATTERNING FACTOR-like protein 5 OS=Arabidopsis thaliana OX=3702 GN=EPFL5 PE=1 SV=1,fasta_file_Arabidopsis,0.0006455607
+tr|A0A251MVR5|A0A251MVR5_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_8G050100 PE=3 SV=1,fasta_file_prunus,0.00063540804
+tr|A0A6J0M7V2|A0A6J0M7V2_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108840240 PE=3 SV=1,fasta_file_Radish,0.0006336805
+tr|A0A6J0JSB1|A0A6J0JSB1_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108810333 PE=3 SV=1,fasta_file_Radish,0.0005620616
+tr|M5WYY5|M5WYY5_PRUPE Epidermal patterning factor-like protein OS=Prunus persica OX=3760 GN=PRUPE_3G235800 PE=3 SV=1,fasta_file_prunus,0.0005586956
+tr|A0A6J0NKV6|A0A6J0NKV6_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108856135 PE=3 SV=1,fasta_file_Radish,0.000534781
+tr|K7MDZ9|K7MDZ9_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_15G258600 PE=3 SV=1,fasta_file_soybean,0.00051691243
+tr|A0A0R0JLL8|A0A0R0JLL8_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_06G248500 PE=3 SV=1,fasta_file_soybean,0.0004922875
+tr|K7K4S3|K7K4S3_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_01G196900 PE=3 SV=1,fasta_file_soybean,0.00048227384
+tr|V7BW87|V7BW87_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_005G060200g PE=3 SV=1,fasta_file_bean,0.0004616252
+tr|V7AJC7|V7AJC7_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_011G174100g PE=3 SV=1,fasta_file_bean,0.00041761124
+tr|I1MU83|I1MU83_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_17G113800 PE=3 SV=1,fasta_file_soybean,0.00040668203
+tr|C6T619|C6T619_SOYBN Epidermal patterning factor-like protein OS=Glycine max OX=3847 GN=GLYMA_08G168400 PE=2 SV=1,fasta_file_soybean,0.00038076975
+tr|A0A3Q7I7R3|A0A3Q7I7R3_SOLLC Epidermal patterning factor-like protein OS=Solanum lycopersicum OX=4081 PE=3 SV=1,fasta_file_tomatoes,0.00037353006
+sp|Q9SV72|EPFL9_ARATH EPIDERMAL PATTERNING FACTOR-like protein 9 OS=Arabidopsis thaliana OX=3702 GN=EPFL9 PE=1 SV=1,fasta_file_Arabidopsis,0.00035709946
+tr|V7BXV3|V7BXV3_PHAVU Epidermal patterning factor-like protein OS=Phaseolus vulgaris OX=3885 GN=PHAVU_005G177700g PE=3 SV=1,fasta_file_bean,0.00034228805
+tr|A0A6J0KPI9|A0A6J0KPI9_RAPSA EPIDERMAL PATTERNING FACTOR-like protein 9 isoform X2 OS=Raphanus sativus OX=3726 GN=LOC108820912 PE=4 SV=1,fasta_file_Radish,0.00028369803
+tr|A0A6J0MB71|A0A6J0MB71_RAPSA Epidermal patterning factor-like protein OS=Raphanus sativus OX=3726 GN=LOC108840914 PE=3 SV=1,fasta_file_Radish,0.00023670838
+sp|Q2V3I3|EPFL4_ARATH EPIDERMAL PATTERNING FACTOR-like protein 4 OS=Arabidopsis thaliana OX=3702 GN=EPFL4 PE=1 SV=1,fasta_file_Arabidopsis,0.00021771561
+tr|A0A6J0L6H8|A0A6J0L6H8_RAPSA EPIDERMAL PATTERNING FACTOR-like protein 7 OS=Raphanus sativus OX=3726 GN=LOC108826595 PE=4 SV=1,fasta_file_Radish,0.00016584242
+tr|A0A9W3CFI3|A0A9W3CFI3_RAPSA EPIDERMAL PATTERNING FACTOR-like protein 7 OS=Raphanus sativus OX=3726 GN=LOC108824542 PE=4 SV=1,fasta_file_Radish,8.7847206e-05
