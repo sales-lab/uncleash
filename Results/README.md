@@ -2,6 +2,16 @@
 
 This directory contains model prediction outputs generated on Cluster 0 using ESM2- and ProtT5-based classifiers. Files are grouped by confidence thresholds and validation purpose.
 
+### 🔹 Top-ranked candidates
+
+- **top_100_candidates_ESM2_2026.fasta**  
+  Top 100 highest-scoring CLE candidates predicted by the ESM2-based model.
+
+- **top_100_candidates_T5_2026.fasta**  
+  Top 100 highest-scoring CLE candidates predicted by the ProtT5-based model.
+
+---
+
 ### 🔹 High-confidence predictions (≥ 0.90)
 
 - **all_high_confidence_ESM2_2026.fasta**  
@@ -19,16 +29,6 @@ This directory contains model prediction outputs generated on Cluster 0 using ES
 
 - **candidates_0.5_to_0.9_high_medium_T5.fasta**  
   Sequences predicted as CLE with probability between 0.50 and 0.90 using the ProtT5-based model.
-
----
-
-### 🔹 Top-ranked candidates
-
-- **top_100_candidates_ESM2_2026.fasta**  
-  Top 100 highest-scoring CLE candidates predicted by the ESM2-based model.
-
-- **top_100_candidates_T5_2026.fasta**  
-  Top 100 highest-scoring CLE candidates predicted by the ProtT5-based model.
 
 ---
 
