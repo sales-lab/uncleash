@@ -43,7 +43,7 @@ CSV files containing predictions for all Cluster 0 proteins with the following c
 |--------|-------------|
 | `name` | Protein identifier |
 | `cluster` | Cluster assignment |
-| `type` | Sequence type |
+| `type` | FASTA origin (species) |
 | `cle_probability` | Predicted CLE probability |
 | `predicted_cle` | Binary CLE prediction (threshold-based) |
 
