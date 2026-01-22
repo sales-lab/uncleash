@@ -19,4 +19,4 @@ This directory contains positive sequences used in this study. Each file corresp
 | **RrCLE.fasta** | *Rotylenchulus reniformis* (reniform nematode). |
 | **Marchantia_Hirakawa2019.txt** | *Marchantia polymorpha* (liverwort). |
 | **Physco_Whitewoods2018.txt** | *Physcomitrium patens* (moss). |
-| **Raphanus_sativus_CLE.txt** | *Raphanus sativus* (radish). **Held-out test set.** |
+| **Raphanus_sativus_CLE.txt** | *Raphanus sativus* (radish). |
