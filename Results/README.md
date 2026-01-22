@@ -54,13 +54,13 @@ CSV files containing predictions for all Cluster 0 proteins with the following c
 - **known_cle_validation_ESM2.csv**  
 - **known_cle_validation_T5.csv**  
 
-Predictions on proteins from Cluster 0 identified as CLE-related by name matching and excluded from both training and candidate sets.  
+Predictions on proteins from Cluster 0 identified as CLE-related by name matching and excluded from training.  
 Columns:
 
 | Column | Description |
 |--------|-------------|
 | `name` | Protein identifier |
-| `type` | Sequence type |
+| `type` | FASTA origin (species) |
 | `cle_probability` | Predicted CLE probability |
 
 **Context (as reported in the manuscript):**  
