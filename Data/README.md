@@ -20,4 +20,4 @@ This directory contains positive sequences used in this study. Each file corresp
 | **Marchantia_Hirakawa2019.txt** | *Marchantia polymorpha* (liverwort). |
 | **Physco_Whitewoods2018.txt** | *Physcomitrium patens* (moss). |
 | **Raphanus_sativus_CLE.txt** | *Raphanus sativus* (radish). |
-| **CLEpositivesFIMO.txt** | *CLE positive used for FIMO analysis. |
+| **CLEpositivesFIMO.txt** | *CLE positive used for FIMO analysis*. |
