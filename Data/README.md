@@ -4,7 +4,7 @@ This directory contains positive sequences used in this study. Each file corresp
 
 | Filename | Contents / Species |
 |----------|-------------------|
-| **240730_Positive_Peptides_CLE.txt** | **Multi-species reference set**. Contains CLE peptides from species without dedicated files: *Arabidopsis thaliana*, *Solanum lycopersicum* (tomato), * Solanum tuberosum* (potato), *Fragaria vesca* (strawberry), *Medicago truncatula*, *Nicotiana attenuata* (tobacco), *Populus trichocarpa*, *Brachypodium distachyon*, *Capsicum annuum*. |
+| **240730_Positive_Peptides_CLE.txt** | **Multi-species reference set**. Contains CLE peptides from species without dedicated files: *Arabidopsis thaliana*, *Solanum lycopersicum* (tomato), *Solanum tuberosum* (potato), *Fragaria vesca* (strawberry), *Medicago truncatula*, *Nicotiana attenuata* (tobacco), *Populus trichocarpa*, *Brachypodium distachyon*, *Capsicum annuum*. |
 | **240725_GLV_test.txt** | **Multi-species GLV / RGF family peptides**. Contains GLV peptides from species without dedicated files: *Solanum lycopersicum*, *Arabidopsis thaliana*, *Fragaria vesca*, *Prunus persica*. |
 | **VIT_CLE_Wang2019.txt** | *Vitis vinifera* (grapevine). |
 | **Prunus_persica_Francese2020.txt** | *Prunus persica* (peach). |
