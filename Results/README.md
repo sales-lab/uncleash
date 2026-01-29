@@ -32,6 +32,29 @@ This directory contains model prediction outputs generated on Cluster 0 using ES
 
 ---
 
+### 🔹 Above 0.5 confidence predictions
+
+- **candidates_above_0.5_all_T5.csv**  
+  Sequences predicted as CLE with probability ≥ 0.50 using the ESM2-based model.
+
+- **candidates_above_0.5_all_esm2.csv**  
+  Sequences predicted as CLE with probability ≥ 0.50 using the ProtT5-based model.
+
+- **union_above_0.5.fasta**  
+  Union of sequences predicted as CLE with probability ≥ 0.50 using both model.
+
+---
+
+### 🔹 0.9 confidence predictions
+
+- **intersection_p09.xlsx**  
+  Intersection of sequences predicted as CLE with probability ≥ 0.90 using both model.
+
+- **union_above_0.9.fasta**  
+  Union of sequences predicted as CLE with probability ≥ 0.90 using both model.
+
+---
+
 ### 🔹 Full model predictions on Cluster 0
 
 - **all_predictions_ESM2.csv**  
@@ -64,7 +87,6 @@ Columns:
 | `cle_probability` | Predicted CLE probability |
 
 **Context (as reported in the manuscript):**  
-As additional validation, the trained models were applied to proteins within Cluster 0 identified as CLE-related by name matching (excluded from both training and candidate sets). For ESM2, 438 proteins were evaluated, of which 51.6% achieved probability ≥ 0.90 and 55.5% achieved probability ≥ 0.70. For ProtT5, 463 proteins were evaluated, of which 54.4% achieved probability ≥ 0.90 and 55.5% achieved probability ≥ 0.70. The moderate detection rates reflect the broad scope of our name filter, which captured not only CLE peptides but also related families (CEP, EPF, IDA, RGF) that share structural features but are not classified as CLE by the models. This specificity indicates that both classifiers learned CLE-specific features rather than general small peptide characteristics.
+As an additional validation, the trained models were applied to proteins within Cluster 0 including in their textual description a term matching the CLE family (these proteins were excluded from both training and candidate sets, as discussed in the Materials and Methods section). For ESM2, 438 proteins were evaluated: 51.6% achieved high confidence, with a probability ≥0.90. In the case of ProtT5, 463 proteins were evaluated, with 54.4% reaching the same threshold. These moderate detection rates do not represent a limit of the classification model. Rather, they reflect the broad scope of our name filter, which retrieved not only CLE peptides but also members of related families (such as CEP, EPF, IDA, and RGF). While these peptides share structural similarities with CLEs, the models correctly distinguished them by assigning lower probabilities. This selectivity is a desirable property, indicating that the classifiers learned CLE-specific features rather than general small-peptide characteristics.
 
 ---
-
